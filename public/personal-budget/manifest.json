@@ -1,23 +1,23 @@
 {
   "app": "personal-budget",
-  "version": "2.2.3",
+  "version": "2.2.4",
   "minNativeVersionCode": 1,
-  "publishedAt": "2026-12-20T22:40:00Z",
-  "notes": "Offline brand logos across Debt, Bills, and Activity",
+  "publishedAt": "2026-12-20T22:45:11Z",
+  "notes": "Fix sheet sync bridge errors, sync the Debts tab, and add offline brand logos",
   "files": [
     {
-      "path": "assets/index-CaaFCnSC.js",
-      "sha256": "3e71d41133c99151db7778c68f9a02b56e9b890ef102bd1eaceb2b080fadd754",
-      "size": 223477
+      "path": "assets/index-Du_KKyCP.js",
+      "sha256": "41d17dec82e4878433e98683fe876a0ec6aa28469476a3230bf2c099b21f1817",
+      "size": 233911
     },
     {
-      "path": "assets/index-D8Rk89A1.css",
-      "sha256": "f4dd41da5383c83a4968124e85a7dd2abf5db8021850d6196dc3e827272541e8",
-      "size": 12233
+      "path": "assets/index-Vr9gbJq1.css",
+      "sha256": "d120c735abf57a4b001917c79a25f3e210f2534200428dc4993a840d464a1c45",
+      "size": 12196
     },
     {
       "path": "index.html",
-      "sha256": "82198b1fbe885af9288640965a19514e757c0f45886843cb3ec1f68803aec935",
+      "sha256": "ed6cbab6503a47fad5ee3c3603e7ab2583c4a3605edd477f3aaac157adb90c3f",
       "size": 551
     }
   ]
