@@ -1,23 +1,23 @@
 {
   "app": "personal-budget",
-  "version": "2.2.1",
+  "version": "2.2.3",
   "minNativeVersionCode": 1,
-  "publishedAt": "2026-12-20T21:58:00Z",
-  "notes": "Dedicated Debt tab, Proposed debt queue, and Suggested Payoff Order",
+  "publishedAt": "2026-12-20T22:40:00Z",
+  "notes": "Offline brand logos across Debt, Bills, and Activity",
   "files": [
     {
-      "path": "assets/index-CnMXMtUY.css",
-      "sha256": "dfd27da457eedd5bae4349e45aa8f3de9a953d687036e18e33757c883685e67c",
-      "size": 11833
+      "path": "assets/index-CaaFCnSC.js",
+      "sha256": "3e71d41133c99151db7778c68f9a02b56e9b890ef102bd1eaceb2b080fadd754",
+      "size": 223477
     },
     {
-      "path": "assets/index-Njcbhotm.js",
-      "sha256": "2022b04cb7e87fd2165452ae1bdfada36bd55baeaf303853021b6b3427c3d495",
-      "size": 206188
+      "path": "assets/index-D8Rk89A1.css",
+      "sha256": "f4dd41da5383c83a4968124e85a7dd2abf5db8021850d6196dc3e827272541e8",
+      "size": 12233
     },
     {
       "path": "index.html",
-      "sha256": "f2afc3a5f56c0910fa61d09e16259c25c87ff7b4e28e8945102fc20d484157cb",
+      "sha256": "82198b1fbe885af9288640965a19514e757c0f45886843cb3ec1f68803aec935",
       "size": 551
     }
   ]
