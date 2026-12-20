@@ -1,9 +1,224 @@
 {
   "app": "audioshelf",
-  "version": "0.0.0",
-  "minNativeVersionCode": 1,
-  "publishedAt": "2026-12-20T00:00:00Z",
-  "notes": "Placeholder manifest awaiting first bundle publish",
-  "files": []
+  "version": "1.3.0",
+  "minNativeVersionCode": 2,
+  "publishedAt": "2026-12-20T21:41:30Z",
+  "notes": "OTA updater support",
+  "files": [
+    {
+      "path": "assets/AbstractID3Parser-BGACs8PH.js",
+      "sha256": "90792ae33a413215511110cdf3a8af19bb4acaed69d55874be59239cbdfcd65d",
+      "size": 1010
+    },
+    {
+      "path": "assets/AiffParser-eu_yTj9s.js",
+      "sha256": "8340acd7c59b453293b6d011e73d5d488bc6548bc934c40aadba4d1ed0054fb2",
+      "size": 3568
+    },
+    {
+      "path": "assets/AsfParser-B2uPCv0Y.js",
+      "sha256": "9cfde5f98bfc99589768fd72cefda1040b0c880957782e290d7efa5a84ac508d",
+      "size": 14823
+    },
+    {
+      "path": "assets/DsdiffParser-BRjHmwTP.js",
+      "sha256": "0e6918a3c0c447fae6a9fa6f8d25d051c141b48fca8e6a513e5ad9f20b93a2f3",
+      "size": 3974
+    },
+    {
+      "path": "assets/DsfParser-B0q_pQAz.js",
+      "sha256": "2185ca513d3ce2b74a5ccef6dc39c2b6253ca3ac9d5ef8728408a089657db48c",
+      "size": 2459
+    },
+    {
+      "path": "assets/FlacParser-BTor4R9Z.js",
+      "sha256": "7060fac946480194dbbac7b28d8e091eb8fc8d71a0e0871bd9eb25e1abaa115b",
+      "size": 6823
+    },
+    {
+      "path": "assets/ID3v2Parser-BbaRR5CN.js",
+      "sha256": "66524e37ee2f6a207258d0aa71ff0c71d7ee9b4d147ef5c56f320fadfd686a18",
+      "size": 10737
+    },
+    {
+      "path": "assets/MP4Parser-CSImNR1S.js",
+      "sha256": "ae2b4a74b6a44e845b33b95f6678e79aaa9f83ca956f4a306f357cffdce7a335",
+      "size": 20317
+    },
+    {
+      "path": "assets/MatroskaParser-D44HabT0.js",
+      "sha256": "b1611d54b58f7124215d4897f73073f3fce0af3cccbf5ccb5314b1b0c018c7cd",
+      "size": 12144
+    },
+    {
+      "path": "assets/MpegParser-N4Ec1NM0.js",
+      "sha256": "96321bae5a8decd2f579540bbec09d4aea12c48eedf3eca9c3061c5b2a9a27f3",
+      "size": 12597
+    },
+    {
+      "path": "assets/MusepackParser-CG9qyP1R.js",
+      "sha256": "5e9b705896ba4d9d303bf2959ce10665ab1f5ecf5dde9ad3775b59e9bbc2bf07",
+      "size": 5485
+    },
+    {
+      "path": "assets/OggParser-Ck0rBdtk.js",
+      "sha256": "87366f53190bb009339b6c9142d231969a6aa870e96cfbbd60d94f73b696b8fa",
+      "size": 7788
+    },
+    {
+      "path": "assets/WavPackParser-CTYmWbrx.js",
+      "sha256": "17e0bf8f9a536125dcfa42a43f5320db5964b002f9aa0d2ffda6f4a084fa5048",
+      "size": 3424
+    },
+    {
+      "path": "assets/WaveParser-BRba8JLf.js",
+      "sha256": "19c8616c1057ec56a6eb33c2d40623870b7da9ed76457c1bb43d47a96bcda6cb",
+      "size": 6545
+    },
+    {
+      "path": "assets/index-DyBerjXA.css",
+      "sha256": "be1d87a862728ea1b6dc71ee3a6c3da84b463dd58e9d10823a5d83d088f90ade",
+      "size": 18542
+    },
+    {
+      "path": "assets/index-fLMUb1wB.js",
+      "sha256": "2de2a74a9056f0336080d2903fecaf97b390a6ede426b35ddb56d7018c5c9d20",
+      "size": 457330
+    },
+    {
+      "path": "assets/workbox-window.prod.es5-Bd17z0YL.js",
+      "sha256": "17bcc17d60dc78f927834b880c39649b03af46fd1f5cdbb8c42c5ae2b515dce9",
+      "size": 5653
+    },
+    {
+      "path": "favicon.png",
+      "sha256": "48efcf2ae2bb2a565231d89c198da327899b50de8d035f47cd16bf8fd3ae6862",
+      "size": 264
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "sha256": "d242fac98d3573b2ec67097f6be1d8a9d1b956710b59ef5b1062bc2eb1a3d7a3",
+      "size": 1250
+    },
+    {
+      "path": "icons/icon-192-maskable.png",
+      "sha256": "6d0ffb0125c6dd1f00678cbaab17304e4bc0cb1298a6f45e05f0c4b9bd3be27a",
+      "size": 1436
+    },
+    {
+      "path": "icons/icon-192.png",
+      "sha256": "4f4512e15f17f4de4389827a157c666be850a46b1fe9de050c05c83ccb1940d5",
+      "size": 1343
+    },
+    {
+      "path": "icons/icon-512-maskable.png",
+      "sha256": "d4ef8516827e64179c49b7de34e55aba11752c3fd30bf47e58f53d88d7aa6d77",
+      "size": 3952
+    },
+    {
+      "path": "icons/icon-512.png",
+      "sha256": "bd843e5c940e856d64991d90161ba0cb8147a4c61234b3b374b2a2473ce71879",
+      "size": 4022
+    },
+    {
+      "path": "index.html",
+      "sha256": "c96cb308d4fe4f2416df4bbc95df31e4cbb9f57b6d0644fc18c0dc9f72d52cbe",
+      "size": 1010
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "cf4af9e8ea5a9e86fdc270bedaef614ff2f4bb148ed1ec12f8acc0215803e80f",
+      "size": 938
+    },
+    {
+      "path": "samples/alice/author.jpg",
+      "sha256": "bf568bdeb7eda3affe19646b47e145a6a1050180605352b4b35565597e02d4f9",
+      "size": 8113
+    },
+    {
+      "path": "samples/alice/ch01.mp3",
+      "sha256": "40d736ba8c8119a1d8d1192221b85d75086f40b2081d1049210633017b62e219",
+      "size": 190196
+    },
+    {
+      "path": "samples/alice/ch02.mp3",
+      "sha256": "4f080454a1f749ce37e41679005738296ab1ec2a33cd6770c54128051323e86f",
+      "size": 145881
+    },
+    {
+      "path": "samples/alice/ch03.mp3",
+      "sha256": "1348f03ddb852791b70e5211212b769df5170559728e8d88862d62663b92bd6d",
+      "size": 138696
+    },
+    {
+      "path": "samples/alice/cover.jpg",
+      "sha256": "5aff8135fd461a567e26075fe1835558e6fe6cce4ce8b71b8e851e02bd6d6bbd",
+      "size": 48898
+    },
+    {
+      "path": "samples/catalog.json",
+      "sha256": "bbd061cf61b83deae970691d87e3975b383c76290de63e6dafd86270686f0fbd",
+      "size": 1999
+    },
+    {
+      "path": "samples/frankenstein/author.jpg",
+      "sha256": "dedadfc36947d9a1962f83ca39411a44da3b512de30ce4d79170a301952f6a9c",
+      "size": 4585
+    },
+    {
+      "path": "samples/frankenstein/ch01.mp3",
+      "sha256": "4c530f0e341035697ddef3cf413af97702681bfaa8997e7e366d0103c4c96570",
+      "size": 166081
+    },
+    {
+      "path": "samples/frankenstein/ch02.mp3",
+      "sha256": "f0d88a6e8341d286dc129cd3651fee741489d33632d9af31dfc082c5cb3061c0",
+      "size": 122715
+    },
+    {
+      "path": "samples/frankenstein/ch03.mp3",
+      "sha256": "781fff4f2e54026b3bc500b3e1dbbfc87ea22084cce9c7d7985156651c6be0b6",
+      "size": 143652
+    },
+    {
+      "path": "samples/frankenstein/cover.jpg",
+      "sha256": "dd99c1c76454ed284f4c762de74f763338218da73edc534c1794379e4f5c27bd",
+      "size": 40652
+    },
+    {
+      "path": "samples/pride/author.jpg",
+      "sha256": "61e9d9cd385a24a9f1e6a523f5ae4591beea4f0322db442cf9d72957896e63ad",
+      "size": 9817
+    },
+    {
+      "path": "samples/pride/ch01.mp3",
+      "sha256": "c74f6c55529d8ee5c4f032ce1577ced88cbf02cc856d4fae27a84b26f59968b6",
+      "size": 210284
+    },
+    {
+      "path": "samples/pride/ch02.mp3",
+      "sha256": "bc6f2e2caec810c184b9786a74ce7a886011dc7f3a02af362753600d030b6239",
+      "size": 152622
+    },
+    {
+      "path": "samples/pride/ch03.mp3",
+      "sha256": "34ac8d5ab5b2da2d37c72fd4d1881ad7cd5b2ab0936d13fabd72dba35ac5d786",
+      "size": 204892
+    },
+    {
+      "path": "samples/pride/cover.jpg",
+      "sha256": "d470211cc519c266b23bb54db82f30c03da6e94c09f2c5d5bca20e34062610c2",
+      "size": 35195
+    },
+    {
+      "path": "sw.js",
+      "sha256": "9239f9e2b166b2fa463a2872b00cff4a5028a79f1155f1161955436c28f9ae8c",
+      "size": 5329
+    },
+    {
+      "path": "workbox-dcde9eb3.js",
+      "sha256": "046096e76e8c6584babb03f8d76fa963d0ccfa195f0b7de847276fa0eaf92eda",
+      "size": 21434
+    }
+  ]
 }
-

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "pride",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "cover": "/samples/pride/cover.jpg",
+    "authorPhoto": "/samples/pride/author.jpg",
+    "chapters": [
+      {
+        "index": 0,
+        "title": "Chapter 1",
+        "src": "/samples/pride/ch01.mp3",
+        "duration": 27.272
+      },
+      {
+        "index": 1,
+        "title": "Chapter 2",
+        "src": "/samples/pride/ch02.mp3",
+        "duration": 20.402
+      },
+      {
+        "index": 2,
+        "title": "Chapter 3",
+        "src": "/samples/pride/ch03.mp3",
+        "duration": 27.402
+      }
+    ],
+    "duration": 75.076
+  },
+  {
+    "id": "alice",
+    "title": "Alice's Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "cover": "/samples/alice/cover.jpg",
+    "authorPhoto": "/samples/alice/author.jpg",
+    "chapters": [
+      {
+        "index": 0,
+        "title": "Down the Rabbit-Hole",
+        "src": "/samples/alice/ch01.mp3",
+        "duration": 24.816
+      },
+      {
+        "index": 1,
+        "title": "The Pool of Tears",
+        "src": "/samples/alice/ch02.mp3",
+        "duration": 20.715
+      },
+      {
+        "index": 2,
+        "title": "A Caucus-Race and a Long Tale",
+        "src": "/samples/alice/ch03.mp3",
+        "duration": 18.416
+      }
+    ],
+    "duration": 63.947
+  },
+  {
+    "id": "frankenstein",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "cover": "/samples/frankenstein/cover.jpg",
+    "authorPhoto": "/samples/frankenstein/author.jpg",
+    "chapters": [
+      {
+        "index": 0,
+        "title": "Letter 1",
+        "src": "/samples/frankenstein/ch01.mp3",
+        "duration": 21.42
+      },
+      {
+        "index": 1,
+        "title": "Letter 2",
+        "src": "/samples/frankenstein/ch02.mp3",
+        "duration": 16.98
+      },
+      {
+        "index": 2,
+        "title": "Chapter 1",
+        "src": "/samples/frankenstein/ch03.mp3",
+        "duration": 18.939
+      }
+    ],
+    "duration": 57.339
+  }
+]
