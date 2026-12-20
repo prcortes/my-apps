@@ -1,23 +1,23 @@
 {
   "app": "personal-budget",
-  "version": "2.2.4",
+  "version": "2.2.5",
   "minNativeVersionCode": 1,
-  "publishedAt": "2026-12-20T22:45:11Z",
-  "notes": "Fix sheet sync bridge errors, sync the Debts tab, and add offline brand logos",
+  "publishedAt": "2026-12-20T23:12:08Z",
+  "notes": "Upgrade the Debt tab with compact cards, payoff strategies, negotiation pipeline, and offer countdown",
   "files": [
     {
-      "path": "assets/index-Du_KKyCP.js",
-      "sha256": "41d17dec82e4878433e98683fe876a0ec6aa28469476a3230bf2c099b21f1817",
-      "size": 233911
+      "path": "assets/index-BhsaNlWy.css",
+      "sha256": "3b36cd7220b8c0ca06783f3633ff48b6408f3f3cc39f2bdfc849c96ae13d10e9",
+      "size": 12312
     },
     {
-      "path": "assets/index-Vr9gbJq1.css",
-      "sha256": "d120c735abf57a4b001917c79a25f3e210f2534200428dc4993a840d464a1c45",
-      "size": 12196
+      "path": "assets/index-DqVsmpnY.js",
+      "sha256": "27203e19cd0aed8a0a6f6b09448396bb8c9e3ff16345133bc8bbf50a33a1fb68",
+      "size": 243491
     },
     {
       "path": "index.html",
-      "sha256": "ed6cbab6503a47fad5ee3c3603e7ab2583c4a3605edd477f3aaac157adb90c3f",
+      "sha256": "5be36ca1a45e32a1f9c61f745b4864f254d34d7fb2ef128cf86b85241ffb3e51",
       "size": 551
     }
   ]
