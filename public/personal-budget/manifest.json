@@ -1,9 +1,24 @@
 {
   "app": "personal-budget",
-  "version": "0.0.0",
+  "version": "2.2.0",
   "minNativeVersionCode": 1,
-  "publishedAt": "2026-12-20T00:00:00Z",
-  "notes": "Placeholder manifest awaiting first bundle publish",
-  "files": []
+  "publishedAt": "2026-12-20T21:41:30Z",
+  "notes": "OTA updater + on-device screenshot import",
+  "files": [
+    {
+      "path": "assets/index-BS7FmtNB.css",
+      "sha256": "003d44ea310986c8b408178102091fefbb6373effb2a876bd511bdb179693db1",
+      "size": 11684
+    },
+    {
+      "path": "assets/index-kh3SubIX.js",
+      "sha256": "febf14e43ab6b87734ef131522deb34588041b22b593b13e7d2dd64643dab332",
+      "size": 201481
+    },
+    {
+      "path": "index.html",
+      "sha256": "f84e886a48f984637fe4852bba426e9fbf57bd8b546edca7ee851891b0525f92",
+      "size": 551
+    }
+  ]
 }
-
