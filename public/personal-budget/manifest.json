@@ -1,0 +1,9 @@
+{
+  "app": "personal-budget",
+  "version": "0.0.0",
+  "minNativeVersionCode": 1,
+  "publishedAt": "2026-12-20T00:00:00Z",
+  "notes": "Placeholder manifest awaiting first bundle publish",
+  "files": []
+}
+
