@@ -3,6 +3,8 @@
 Static host for over-the-air (OTA) web UI bundles, published with GitHub Pages at
 [https://prcortes.github.io/my-apps/](https://prcortes.github.io/my-apps/).
 
+Live base URL: `https://prcortes.github.io/my-apps/`
+
 This repository holds only public bundle files and manifests. Do not commit
 personal data such as names, balances, transactions, sheet URLs, or account
 numbers.
