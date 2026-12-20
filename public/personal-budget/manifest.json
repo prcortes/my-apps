@@ -1,23 +1,23 @@
 {
   "app": "personal-budget",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "minNativeVersionCode": 1,
-  "publishedAt": "2026-12-20T21:41:30Z",
-  "notes": "OTA updater + on-device screenshot import",
+  "publishedAt": "2026-12-20T21:58:00Z",
+  "notes": "Dedicated Debt tab, Proposed debt queue, and Suggested Payoff Order",
   "files": [
     {
-      "path": "assets/index-BS7FmtNB.css",
-      "sha256": "003d44ea310986c8b408178102091fefbb6373effb2a876bd511bdb179693db1",
-      "size": 11684
+      "path": "assets/index-CnMXMtUY.css",
+      "sha256": "dfd27da457eedd5bae4349e45aa8f3de9a953d687036e18e33757c883685e67c",
+      "size": 11833
     },
     {
-      "path": "assets/index-kh3SubIX.js",
-      "sha256": "febf14e43ab6b87734ef131522deb34588041b22b593b13e7d2dd64643dab332",
-      "size": 201481
+      "path": "assets/index-Njcbhotm.js",
+      "sha256": "2022b04cb7e87fd2165452ae1bdfada36bd55baeaf303853021b6b3427c3d495",
+      "size": 206188
     },
     {
       "path": "index.html",
-      "sha256": "f84e886a48f984637fe4852bba426e9fbf57bd8b546edca7ee851891b0525f92",
+      "sha256": "f2afc3a5f56c0910fa61d09e16259c25c87ff7b4e28e8945102fc20d484157cb",
       "size": 551
     }
   ]
