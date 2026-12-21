@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.1.11",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.11-test.apk",
-  "sha256": "d9ba019c139c13bce17758d587d2741ef53889552e2eaf61b7605f27bf60d6b2",
-  "releaseNotes": "Auto-hide 'Navigate to busy area' pill during active Uber/Lyft trips (while keeping stacked-ride Offer HUD), smooth drag anywhere with saved position, and git checkpoint tags.",
-  "publishedAt": "2026-12-21T02:20:00Z"
+  "versionCode": 13,
+  "versionName": "0.1.12",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.12-test.apk",
+  "sha256": "fe66aa62ac7cf4d7720f568c1f05cfae36845a6f696b827e38a87bcb8e973915",
+  "releaseNotes": "Fixed 100x fare decimal bug ($7.04 -> $1.04/mi & $25/hr) + show parsed fare on HUD, blocked fake offers during active nav, eliminated banner flicker, and shrank busy-area pill with Bring Uber Back Online cleanly below.",
+  "publishedAt": "2026-12-21T02:42:00Z"
 }
