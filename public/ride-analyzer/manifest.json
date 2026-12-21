@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.1.12",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.12-test.apk",
-  "sha256": "fe66aa62ac7cf4d7720f568c1f05cfae36845a6f696b827e38a87bcb8e973915",
-  "releaseNotes": "Fixed 100x fare decimal bug ($7.04 -> $1.04/mi & $25/hr) + show parsed fare on HUD, blocked fake offers during active nav, eliminated banner flicker, and shrank busy-area pill with Bring Uber Back Online cleanly below.",
-  "publishedAt": "2026-12-21T02:42:00Z"
+  "versionCode": 14,
+  "versionName": "0.1.13",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.13-test.apk",
+  "sha256": "1358f4e31acba7b0a3846f8fe8fdad6ff3e4b91a1a9f202928fca7e36e6e1e83",
+  "releaseNotes": "v0.1.13: Big TAKE/SKIP + $/hr top-row HUD, discrete draggable on-screen navigation on Busy Area Begin (no Google Maps jump), Preferred App picker (returns to preferred app once the other app's request clears), fixed auto-decline on all SKIP offers, killed Lyft-Uber switching loop, and fixed HUD flicker/auto-dismiss.",
+  "publishedAt": "2026-12-21T03:09:00Z"
 }
