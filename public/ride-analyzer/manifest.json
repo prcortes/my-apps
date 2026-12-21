@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "0.1.10",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.10-test.apk",
-  "sha256": "43bc96de7acc56b583b71768a232b4b8b00dbc4debd4c4e2a54f56890f3f0830",
-  "releaseNotes": "Fixed offer card hidden by v0.1.9 foreground gate on real ride requests, plus compact draggable 'Navigate to busy area' overlay pill with 1-tap Begin Google Maps navigation.",
-  "publishedAt": "2026-12-21T02:05:00Z"
+  "versionCode": 12,
+  "versionName": "0.1.11",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.11-test.apk",
+  "sha256": "d9ba019c139c13bce17758d587d2741ef53889552e2eaf61b7605f27bf60d6b2",
+  "releaseNotes": "Auto-hide 'Navigate to busy area' pill during active Uber/Lyft trips (while keeping stacked-ride Offer HUD), smooth drag anywhere with saved position, and git checkpoint tags.",
+  "publishedAt": "2026-12-21T02:20:00Z"
 }
