@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "0.1.14",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.14-test.apk",
-  "sha256": "b5681a824814d6ac5feb7d9d9e9e91168035c8fa4231981d669dacd8a62dfc1c",
-  "releaseNotes": "v0.1.14: Fixed Uber overlay disappearing after 2s during sparse redraws, fixed UberX math with Avg. wait time at pickup & mins plural ($5.07 / 3.0 mi / 13 min = $1.69/mi, $23.40/hr), added GPS-stamped offer & idle wait-time heat-zone intelligence with Profit Score ranking and CSV export.",
-  "publishedAt": "2026-12-21T03:24:18Z"
+  "versionCode": 16,
+  "versionName": "0.1.15",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.15-test.apk",
+  "sha256": "9bee3cf22b75a7f2d43579c34d4b479ae60f79c2fdedf80fe4c18d8d9673262f",
+  "releaseNotes": "v0.1.15: Multi-Device Cloud Sync (Galaxy & Pixel via Sync Code), Uber-over-Lyft floating cards tagged UBER · BID (Trip Radar) without triggering active-trip pauses, fixed $13.04 / 12.0 mi ($1.09/mi) parser bug, and kept busy-area pill hidden during active offers.",
+  "publishedAt": "2026-12-21T03:40:50Z"
 }
