@@ -1,0 +1,8 @@
+{
+  "versionCode": 6,
+  "versionName": "0.1.5",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.5-test.apk",
+  "sha256": "bb47b4d690592058b66ee04de93a32db6eb2c84855bf9ad592dbeb707e68a234",
+  "releaseNotes": "Guided Shizuku setup in Android/Samsung order, optional Tasker/Termux expander, and GitHub Pages OTA updates.",
+  "publishedAt": "2026-12-21T01:10:00Z"
+}
