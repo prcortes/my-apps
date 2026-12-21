@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "0.1.18",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.18-test.apk",
-  "sha256": "2490b56b6df030bef48a51ce379eab6b4602eafe449d0802091f66000ffdae70",
-  "releaseNotes": "Fixed mid-trip app switching and Go Online bug: 8s sustained trip-end hold prevents Auto-Resume/Preferred App flickers, recognizes already-offline GO/Go Online screens without tapping anything, strict explicit Go Offline matching only, and single-attempt pause per trip unless a live offer card appears.",
-  "publishedAt": "2026-12-21T04:21:05Z"
+  "versionCode": 20,
+  "versionName": "0.1.19",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.19-test.apk",
+  "sha256": "e375b40d65375c7be0d69231afb8cf595b2914b440cc42cca10d00605f06b414",
+  "releaseNotes": "Widened Offer HUD (~91% screen width, single-line $/hr and $/mi metrics with zero wrapping), fixed Auto-Decline on queued UberX cards by supporting unlabeled FrameLayout X buttons plus an anchored 600ms gesture-tap fallback at the card header, and added live Auto-Decline status text on the HUD.",
+  "publishedAt": "2026-12-21T04:36:53Z"
 }
