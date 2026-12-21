@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "0.1.6",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.6-test.apk",
-  "sha256": "7cab455e8f8c32a3c0e7be4f8b39d6a21f08c371224e3371366664d3aee11556",
-  "releaseNotes": "Fixes Uber floating overlays over Lyft (multi-window scan, UBER/LYFT badge, I'm interested & close bounds, mins/wait-time parsing) and auto-hides the offer card on idle screens.",
-  "publishedAt": "2026-12-21T01:26:00Z"
+  "versionCode": 9,
+  "versionName": "0.1.8",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.8-test.apk",
+  "sha256": "fa2cdc48dd61c19e68eeab8c245b5c4b1675cd98a9eac20225580974851f5c31",
+  "releaseNotes": "Crash hardening + bundled arm64 ML Kit OCR fallback, simplified tabs, editable Minimum Fare ($6.00) auto-reject ON by default, and Low Passenger Rating (<4.80) HUD flag.",
+  "publishedAt": "2026-12-21T01:41:00Z"
 }
