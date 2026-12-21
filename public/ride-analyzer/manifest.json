@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "0.1.16",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.16-test.apk",
-  "sha256": "e794a476cad6df3e106284367dc916edc27c0f496cfb21f510061198076f3c4e",
-  "releaseNotes": "Option 1 solid emerald GPS turn-by-turn banner with auto-shrink & S/M toggle, one-shot Auto-Pause Other App on confirmed trips & won Uber bids, sleek expandable Preferred App bubble, dropoff area quality badges, Hot TAKE nudge, Learning Mode, and Daily Earnings Pace.",
-  "publishedAt": "2026-12-21T03:49:42Z"
+  "versionCode": 18,
+  "versionName": "0.1.17",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.17-test.apk",
+  "sha256": "74195309c87d154f8650b64a82d06c24b28e87419a091c8312e70b44374ae40e",
+  "releaseNotes": "Auto-Decline now works on queued while-on-trip Uber & Lyft offers (card-scoped X matching + heads-up notification protection), continuous active-trip app tracking keeps the other app offline for the whole trip without looping, and all settings now persist cleanly across updates.",
+  "publishedAt": "2026-12-21T04:11:04Z"
 }
