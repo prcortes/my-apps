@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "0.1.13",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.13-test.apk",
-  "sha256": "1358f4e31acba7b0a3846f8fe8fdad6ff3e4b91a1a9f202928fca7e36e6e1e83",
-  "releaseNotes": "v0.1.13: Big TAKE/SKIP + $/hr top-row HUD, discrete draggable on-screen navigation on Busy Area Begin (no Google Maps jump), Preferred App picker (returns to preferred app once the other app's request clears), fixed auto-decline on all SKIP offers, killed Lyft-Uber switching loop, and fixed HUD flicker/auto-dismiss.",
-  "publishedAt": "2026-12-21T03:09:00Z"
+  "versionCode": 15,
+  "versionName": "0.1.14",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.14-test.apk",
+  "sha256": "b5681a824814d6ac5feb7d9d9e9e91168035c8fa4231981d669dacd8a62dfc1c",
+  "releaseNotes": "v0.1.14: Fixed Uber overlay disappearing after 2s during sparse redraws, fixed UberX math with Avg. wait time at pickup & mins plural ($5.07 / 3.0 mi / 13 min = $1.69/mi, $23.40/hr), added GPS-stamped offer & idle wait-time heat-zone intelligence with Profit Score ranking and CSV export.",
+  "publishedAt": "2026-12-21T03:24:18Z"
 }
