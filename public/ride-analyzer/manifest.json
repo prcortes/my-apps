@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "0.1.5",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.5-test.apk",
-  "sha256": "bb47b4d690592058b66ee04de93a32db6eb2c84855bf9ad592dbeb707e68a234",
-  "releaseNotes": "Guided Shizuku setup in Android/Samsung order, optional Tasker/Termux expander, and GitHub Pages OTA updates.",
-  "publishedAt": "2026-12-21T01:10:00Z"
+  "versionCode": 7,
+  "versionName": "0.1.6",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.6-test.apk",
+  "sha256": "7cab455e8f8c32a3c0e7be4f8b39d6a21f08c371224e3371366664d3aee11556",
+  "releaseNotes": "Fixes Uber floating overlays over Lyft (multi-window scan, UBER/LYFT badge, I'm interested & close bounds, mins/wait-time parsing) and auto-hides the offer card on idle screens.",
+  "publishedAt": "2026-12-21T01:26:00Z"
 }
