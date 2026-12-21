@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "0.1.17",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.17-test.apk",
-  "sha256": "74195309c87d154f8650b64a82d06c24b28e87419a091c8312e70b44374ae40e",
-  "releaseNotes": "Auto-Decline now works on queued while-on-trip Uber & Lyft offers (card-scoped X matching + heads-up notification protection), continuous active-trip app tracking keeps the other app offline for the whole trip without looping, and all settings now persist cleanly across updates.",
-  "publishedAt": "2026-12-21T04:11:04Z"
+  "versionCode": 19,
+  "versionName": "0.1.18",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.18-test.apk",
+  "sha256": "2490b56b6df030bef48a51ce379eab6b4602eafe449d0802091f66000ffdae70",
+  "releaseNotes": "Fixed mid-trip app switching and Go Online bug: 8s sustained trip-end hold prevents Auto-Resume/Preferred App flickers, recognizes already-offline GO/Go Online screens without tapping anything, strict explicit Go Offline matching only, and single-attempt pause per trip unless a live offer card appears.",
+  "publishedAt": "2026-12-21T04:21:05Z"
 }
