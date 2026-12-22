@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "0.1.31",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.31-test.apk",
-  "sha256": "9ff7927ec9c15825f5dcdcdd0e7b052c0127cafad86be34c31f44eb641370ceb",
-  "releaseNotes": "New offer banner: pay per hour on the left, fare on the right, plus pickup and drop-off lines. Drop-off areas are rated Busy, Average, Slow or Avoid from your own waits there, and Slow or Avoid can mark a grade down. Lyft Turbo bonuses show when the offer lists one. The grade no longer flips back when the same offer is read again. Your data stays.",
-  "publishedAt": "2026-12-22T23:28:03Z"
+  "versionCode": 33,
+  "versionName": "0.1.32",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.32-test.apk",
+  "sha256": "c3e21e694200be0d447a580756535c1a640a7798e94de6c88b90c1d184ac4129",
+  "releaseNotes": "Chicago street drop-offs can now be rated. The app looks up the drop-off street with your phone's own address service and uses your own waits in the nearest known area, up to 5 miles away, shown as near Pilsen. Only the drop-off text is sent, and it is free. If the street isn't found quickly, it says Not rated. Your data stays.",
+  "publishedAt": "2026-12-22T23:46:29Z"
 }
