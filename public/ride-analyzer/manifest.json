@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "0.1.25",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.25-test.apk",
-  "sha256": "1e160ef1ca5294855995cc035d14d53159c2461570ab52e12af2ad53be979511",
-  "releaseNotes": "New Radar car icon, easier to see on your home screen, in the app and in notifications. It also follows your phone's themed icon colors if you use them.",
-  "publishedAt": "2026-12-22T18:36:40Z"
+  "versionCode": 27,
+  "versionName": "0.1.26",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.26-test.apk",
+  "sha256": "43171a0658e42f49e9a7f851618e189b08b2bc0a2a13244842dfe255080e0ad7",
+  "releaseNotes": "Backups. The app now saves a copy of your offers, trips, earnings, expenses, miles, rules and settings before each update, and in Documents, RideAnalyzer, where an uninstall can't delete it. After a reinstall it offers to bring everything back. See Setup, Backups.",
+  "publishedAt": "2026-12-22T21:15:07Z"
 }
