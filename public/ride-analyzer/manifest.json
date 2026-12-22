@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "0.1.20",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.20-test.apk",
-  "sha256": "5d5e2c75d6f0d900804f106723e19da89673a6c15eaa959e89b442b7b43c08e2",
-  "releaseNotes": "New four-tab design: Drive, Rules, Earnings and Setup, with matching overlays on top of Uber and Lyft. The offer banner now shows the fare first, which app it is from, and when it was declined. Switch Uber or Lyft off to drive just one. Optional start and stop for your apps from the main switch. Mileage log, expenses, actual trip pay and a year-end export. The offer banner closes when the offer ends and comes back for the next one.",
-  "publishedAt": "2026-12-22T07:09:31Z"
+  "versionCode": 22,
+  "versionName": "0.1.21",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.21-test.apk",
+  "sha256": "3079b462112776f7d2d216b419fbe8e8460a1e5b4fd857d132518a365981167b",
+  "releaseNotes": "Lyft declines now aim at the X in the top right corner. On Uber, a bright SKIP marker beside the X and a short buzz show which offers to skip. Each offer gets one decline tap at most. Miles and minutes always cover the whole trip, and offers show up sooner. The banner closes sooner after an offer ends. No more false offers or missed-offer captures from other screens. Turning one app on and the other off now does both.",
+  "publishedAt": "2026-12-22T07:55:34Z"
 }
