@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "0.1.22",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.22-test.apk",
-  "sha256": "06f5be3df4c968009a78bd6151da9c96bda11b2e73a6d1e60c365b01b912622f",
-  "releaseNotes": "New map of where your offers pay best, by area and time of day: Earnings, Where offers pay best. Grades now also learn from your own past offers, and you can turn that off in Rules, More rules. Today's pace, the recap and the budget count only trips you drove. The street maps work again. Connect your two phones with a QR code in Setup, My other phone: offers, trips, pay, expenses, miles and rules sync directly over the same Wi-Fi or hotspot. Update both phones before you connect them.",
-  "publishedAt": "2026-12-22T08:43:54Z"
+  "versionCode": 24,
+  "versionName": "0.1.23",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.23-test.apk",
+  "sha256": "13c753ec225338e27886be650e65f0f4302ccb1fc517e692b9c5ad5c2c8f7d9a",
+  "releaseNotes": "Better pairing for your two phones: if one phone can't reach the other, the other one now tries too. The code updates itself when you change Wi-Fi or turn on a hotspot. If it still can't connect, it tells you whether the phones are on different networks. Update both phones first, then open Setup, My other phone.",
+  "publishedAt": "2026-12-22T09:12:05Z"
 }
