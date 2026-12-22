@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "0.1.27",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.27-test.apk",
-  "sha256": "be004975f45c7228e0be6716ea4900178406f3b86602f16f7c35439a561c95dd",
-  "releaseNotes": "New look. A History tab shows every offer with its grade, pay, $/hour, $/mile and miles, with filters and pictures. Bigger pay numbers on the offer banner, with a white Uber or pink Lyft tag. Light by day and dark at night; change it in Setup, Look. Your data is backed up when the new version first opens. Update both phones.",
-  "publishedAt": "2026-12-22T21:16:05Z"
+  "versionCode": 29,
+  "versionName": "0.1.28",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.28-test.apk",
+  "sha256": "5a963a020097a8d07b20fcb9a8dab924ad66219643749b8f52338fa920d608cb",
+  "releaseNotes": "Fixes the black map in Where to wait. It now shows the streets, you and the three best areas, and is light by day. If the map can't load, it says so. Your data is backed up before this update installs.",
+  "publishedAt": "2026-12-22T21:36:33Z"
 }
