@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "0.1.28",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.28-test.apk",
-  "sha256": "5a963a020097a8d07b20fcb9a8dab924ad66219643749b8f52338fa920d608cb",
-  "releaseNotes": "Fixes the black map in Where to wait. It now shows the streets, you and the three best areas, and is light by day. If the map can't load, it says so. Your data is backed up before this update installs.",
-  "publishedAt": "2026-12-22T21:36:33Z"
+  "versionCode": 30,
+  "versionName": "0.1.29",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.29-test.apk",
+  "sha256": "963626ba08b66b319385ba7cfd1c240dd04827fcf8ee210df9c9d90e00c36a47",
+  "releaseNotes": "Rule profiles: Regular, Weekend and Holiday each have their own lowest pay and HOT and MAYBE limits. Switch on Drive, or let the app switch by itself (off at first). All three start as copies of your current rules. The banner, History and Earnings show the profile. Drive and Rules are tidier. Your data stays; update both phones to sync profiles.",
+  "publishedAt": "2026-12-22T22:24:37Z"
 }
