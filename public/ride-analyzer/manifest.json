@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "0.1.30",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.30-test.apk",
-  "sha256": "ebec1438a8c7732044066ef21be35a6395b48136857bca05d47b37d07ccb73ac",
-  "releaseNotes": "Clearer offer banner: bigger pay per hour in the grade color, a flame for HOT offers, a bigger close button and quieter notes. A decline message no longer stays on the next offer, and the banner moves off the offer's buttons. Your data stays.",
-  "publishedAt": "2026-12-22T22:58:17Z"
+  "versionCode": 32,
+  "versionName": "0.1.31",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.31-test.apk",
+  "sha256": "9ff7927ec9c15825f5dcdcdd0e7b052c0127cafad86be34c31f44eb641370ceb",
+  "releaseNotes": "New offer banner: pay per hour on the left, fare on the right, plus pickup and drop-off lines. Drop-off areas are rated Busy, Average, Slow or Avoid from your own waits there, and Slow or Avoid can mark a grade down. Lyft Turbo bonuses show when the offer lists one. The grade no longer flips back when the same offer is read again. Your data stays.",
+  "publishedAt": "2026-12-22T23:28:03Z"
 }
