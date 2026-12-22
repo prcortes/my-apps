@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "0.1.19",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.19-test.apk",
-  "sha256": "e375b40d65375c7be0d69231afb8cf595b2914b440cc42cca10d00605f06b414",
-  "releaseNotes": "Widened Offer HUD (~91% screen width, single-line $/hr and $/mi metrics with zero wrapping), fixed Auto-Decline on queued UberX cards by supporting unlabeled FrameLayout X buttons plus an anchored 600ms gesture-tap fallback at the card header, and added live Auto-Decline status text on the HUD.",
-  "publishedAt": "2026-12-21T04:36:53Z"
+  "versionCode": 21,
+  "versionName": "0.1.20",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.20-test.apk",
+  "sha256": "5d5e2c75d6f0d900804f106723e19da89673a6c15eaa959e89b442b7b43c08e2",
+  "releaseNotes": "New four-tab design: Drive, Rules, Earnings and Setup, with matching overlays on top of Uber and Lyft. The offer banner now shows the fare first, which app it is from, and when it was declined. Switch Uber or Lyft off to drive just one. Optional start and stop for your apps from the main switch. Mileage log, expenses, actual trip pay and a year-end export. The offer banner closes when the offer ends and comes back for the next one.",
+  "publishedAt": "2026-12-22T07:09:31Z"
 }
