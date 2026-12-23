@@ -1,0 +1,9 @@
+{
+  "app": "personal-budget",
+  "versionCode": 14,
+  "versionName": "2.7.1",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-14.apk",
+  "sha256": "a5a25d5bfd3a153d73778b9f2bdd15ced48234cbb7cebc92248093e2106e6702",
+  "size": 4160592,
+  "notes": "Bank balances and transactions through Plaid, Uber Pro Card, no built-in data"
+}

@@ -1,19 +1,19 @@
 {
   "app": "personal-budget",
-  "version": "2.3.1",
-  "minNativeVersionCode": 1,
-  "publishedAt": "2026-12-20T23:42:41Z",
-  "notes": "OTA v2.3.1 tab-by-tab UX polish: global settings and month switcher, last synced, Quick Add, compact Home, Activity filters, Budget summary, Bills mark paid, Debt remaining split",
+  "version": "2.7.1",
+  "minNativeVersionCode": 14,
+  "publishedAt": "2026-12-23T08:49:08.907Z",
+  "notes": "Bank balances and transactions through Plaid, Uber Pro Card, no built-in data",
   "files": [
     {
       "path": "apple-touch-icon.png",
-      "sha256": "e006205a71fd0291d0679d4846ce9a8b16850402a2fe1efbf90b8c30c3460a93",
-      "size": 31611
+      "sha256": "7b9b8903f5e58ab2558987fa0c679affec8e6ef9c4c52c8c2931c8ef3023ad45",
+      "size": 13583
     },
     {
-      "path": "assets/index-BNyeAAX6.js",
-      "sha256": "a537a5d49188f649065d8d924f580f29be7e61073da7d83aaf3d6eb3b8a98aa2",
-      "size": 261064
+      "path": "assets/index-BgQKuShf.js",
+      "sha256": "64a54736284905959575112786d7ffb93238e291f8807d340334cfc55a4e8d74",
+      "size": 277873
     },
     {
       "path": "assets/index-C-S2Pir8.css",
@@ -22,18 +22,18 @@
     },
     {
       "path": "favicon.png",
-      "sha256": "e23c5e5079f95e31843fbaf2d72d8db8bf4cfd7393c8a52288382c955455ebc4",
-      "size": 1877
+      "sha256": "a8506b6beb40bcf01431b49935dc11142a6a98132cf32b94eb2fd80c4c409da0",
+      "size": 9008
     },
     {
       "path": "icon-192.png",
-      "sha256": "3b859da28dea8aebd7ee6a5ad39f3ef7305f66a5eafe24b85198524f2457d80b",
-      "size": 35002
+      "sha256": "c437ea7aea924f572806e93689aa700fa6f42164117f7fff7f827deb2a5fa2f7",
+      "size": 14091
     },
     {
       "path": "index.html",
-      "sha256": "88a0704f5e1bd3edea09d985d6ed6b350a7979c46b4375e80b384b93398ed807",
-      "size": 679
+      "sha256": "fe1b2bacebed45841c42aec287fa3ea9068d688a0cf75df629791eaffcb070dd",
+      "size": 698
     }
   ]
 }
