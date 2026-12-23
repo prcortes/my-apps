@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "0.1.36",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.36-test.apk",
-  "sha256": "2807f0b2f738b12f3bac6fc1638ffd5b8b107d28dd9c290a8d9711ca4641d9c7",
-  "releaseNotes": "The offer banner now covers the whole Uber or Lyft offer card, down to just above Accept. Tap the banner to hide it and see the card and its X. Lyft offers that arrive during a trip (Add to queue) are now graded too, and SKIP ones are declined like other Lyft offers.",
-  "publishedAt": "2026-12-23T09:50:41Z"
+  "versionCode": 38,
+  "versionName": "0.1.37",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.37-test.apk",
+  "sha256": "9944dabd0ffbf4734b5d173e78b1d629517832acbcd13f28477255d37aec0ad3",
+  "releaseNotes": "The offer banner no longer covers the Uber or Lyft offer card. It is only as tall as its text and sits above the card, so the card, its X and Accept stay visible. Lyft Add to queue offers are still graded, and SKIP ones declined.",
+  "publishedAt": "2026-12-23T10:02:36Z"
 }
