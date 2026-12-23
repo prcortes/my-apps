@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 35,
-  "versionName": "2.13.8",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-35.apk",
-  "sha256": "a587f47bb796864d0e485b8122e83f4699a2ef823b7e3649b50c52bdeec56c3e",
-  "size": 4252341,
-  "notes": "Overview widget redesigned: safe to spend today, last 7 days, next bill and bigger buttons. If yours looks cut off, drag it to 4 rows tall"
+  "versionCode": 36,
+  "versionName": "2.13.9",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-36.apk",
+  "sha256": "98cbf5f71fc9edabbd7076c0ec0c1090bea8bd9c48e923aae6955b0b7f5bf6c1",
+  "size": 4260469,
+  "notes": "Safe today, Cash, Bills and Debt widgets redesigned, and See all in Activity now shows the account's transactions"
 }
