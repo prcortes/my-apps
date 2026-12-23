@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 36,
-  "versionName": "2.13.9",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-36.apk",
-  "sha256": "98cbf5f71fc9edabbd7076c0ec0c1090bea8bd9c48e923aae6955b0b7f5bf6c1",
-  "size": 4260469,
-  "notes": "Safe today, Cash, Bills and Debt widgets redesigned, and See all in Activity now shows the account's transactions"
+  "versionCode": 38,
+  "versionName": "2.14.1",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-38.apk",
+  "sha256": "cc59be70ac02cc2bb1ac385d5262a73f2e20b91433c5f9219b41593249c17318",
+  "size": 4267333,
+  "notes": "One bank charge no longer marks a bill paid in two months; past-due bills say Overdue; Hide amounts covers bill and account lines. Plus the new look on every tab and mark paid with Undo."
 }
