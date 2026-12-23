@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.10.1",
-  "minNativeVersionCode": 18,
-  "publishedAt": "2026-12-23T10:06:43.498Z",
-  "notes": "Budget suggestions fixed with Accept and Reject, clearer categories, more merchant logos",
+  "version": "2.11.0",
+  "minNativeVersionCode": 20,
+  "publishedAt": "2026-12-23T10:30:09.595Z",
+  "notes": "Budget tab as cards with a tap panel, separate cards per bank account, savings left out of cash",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-BuNI-FZZ.js",
-      "sha256": "c5975a6510828f2e9d93fe1a54a676c1205bcdfab65b631a68310fea855c7511",
-      "size": 343226
+      "path": "assets/index-WYBaAiKl.js",
+      "sha256": "4f02afd26458e0283b0372a60473e23267cb298cbfc8f0a28ee935832e32a21a",
+      "size": 351732
     },
     {
-      "path": "assets/index-DOlVaDYz.css",
-      "sha256": "bab25a4cc1743acfee43eb3b453b3ba5ad3481f5e1c15c3ac85013a7c63b816f",
-      "size": 14683
+      "path": "assets/index-_KWmQyvR.css",
+      "sha256": "c95255647e82170d38506fbfa7c8094efe858461a680e1ce4f6af9fcfef944f6",
+      "size": 16011
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "18c8841512656461cc951f4a2ae15d051ce6fff32ecb4be5101959a78486c758",
+      "sha256": "72558fd6731503b9061d5feffb44c2e6a937ffd064adbae30f2b33c65355dcc2",
       "size": 698
     },
     {

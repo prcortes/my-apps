@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 18,
-  "versionName": "2.10.1",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-18.apk",
-  "sha256": "57297f5a9252b2dc8d3aa1a06ff04233027ce841ed761275570622defd8d51e1",
-  "size": 4215561,
-  "notes": "Budget suggestions fixed with Accept and Reject, clearer categories, more merchant logos"
+  "versionCode": 20,
+  "versionName": "2.11.0",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-20.apk",
+  "sha256": "5b327a3f666a0a246dd43ffaf2014528fa3a3c5d1fa8efdeee25ba9adb9a1b2a",
+  "size": 4220285,
+  "notes": "Budget tab as cards with a tap panel, separate cards per bank account, savings left out of cash"
 }
