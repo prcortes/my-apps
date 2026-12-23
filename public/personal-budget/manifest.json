@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.12.0",
-  "minNativeVersionCode": 22,
-  "publishedAt": "2026-12-23T11:01:30.738Z",
-  "notes": "Simpler Home, new Cash flow card, tap a month to see its purchases, Ally accounts on one card",
+  "version": "2.12.1",
+  "minNativeVersionCode": 23,
+  "publishedAt": "2026-12-23T11:14:07.215Z",
+  "notes": "Settings in groups, full-width account cards, update check when you open the app, longer pull to sync",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-BgR4UvkN.css",
-      "sha256": "6b3c330acb092a324999a4b72c9e1c29a3c309a35b524c161afeb108e3dd99a6",
-      "size": 17131
+      "path": "assets/index-B0SRk9LB.js",
+      "sha256": "29eaec33ff9232f4bb96275b73a013da23dfd65648da6370630ed238f61231f7",
+      "size": 359192
     },
     {
-      "path": "assets/index-I6M41HlH.js",
-      "sha256": "dd38a1b55d976ccabd51ffd1ed71a8826191ac24e7ee88c6ac9a5e95d91f17f0",
-      "size": 357699
+      "path": "assets/index-CqhKJ-_S.css",
+      "sha256": "007e0b064a9b97a7f4fdfde5f1c2093bbf82dba0bedb54893b713c6beef2c5ff",
+      "size": 17423
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "ffa12d7d47aae60ae4a80371daa819a21c2eb244ed607d160df8f9933928daca",
+      "sha256": "385eb20a4140d17cdea522ef97d80837d1a44a39417faa5e00ee19d8510dd635",
       "size": 698
     },
     {
