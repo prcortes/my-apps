@@ -1,89 +1,89 @@
 {
   "app": "audioshelf",
-  "version": "1.7.1",
+  "version": "1.7.2",
   "minNativeVersionCode": 6,
-  "publishedAt": "2026-12-23T22:53:02.746Z",
-  "notes": "See, add, change, remove or clear your linked folders in one place.",
+  "publishedAt": "2026-12-23T23:03:39.830Z",
+  "notes": "Fixes duplicated books after linking a folder. The copy with your place stays.",
   "files": [
     {
-      "path": "assets/AbstractID3Parser-Cl_yE1Sk.js",
-      "sha256": "0b9b2473cd4b036783c7004f41594a012775379e53875ad87dd397ad0776d26e",
+      "path": "assets/AbstractID3Parser-0GvKVYD5.js",
+      "sha256": "ecfd9da2aa4949d13c804ad506e402529fe16ded31d6197d399bee189771bd85",
       "size": 1010
     },
     {
-      "path": "assets/AiffParser-C6G6-C3z.js",
-      "sha256": "637ab4d474e2d6a1124b61023be4fd292ad1a7d3f9a27497c3947126bda93db6",
+      "path": "assets/AiffParser-D7TMasgf.js",
+      "sha256": "206077104a668b254694b6efb6497fb4cb61a1771fb755648c40c36ce70d08ce",
       "size": 3568
     },
     {
-      "path": "assets/AsfParser-BWEIO3pQ.js",
-      "sha256": "7caf1da71ea69ba7b7f2e0b6f1f866ef22df8e93f4c822636b9d4b57420a5a6d",
+      "path": "assets/AsfParser-BMxHq5No.js",
+      "sha256": "d12c8efbe820ea6e249851db7efd6821ad43fd765bee4e9e84068be7e9b4b7f1",
       "size": 14823
     },
     {
-      "path": "assets/DsdiffParser-BFXlpwhE.js",
-      "sha256": "f642e52d60c0398c1bc114e717b3b6bcf0f1fe4f5a1c9374c8b51c375258a799",
+      "path": "assets/DsdiffParser-BJaV7Gal.js",
+      "sha256": "7c13ab98946803385ec40a78e810ae8b090d751bbd2e3db18b0f789f4af05b09",
       "size": 3974
     },
     {
-      "path": "assets/DsfParser-DvfKTkdO.js",
-      "sha256": "e84ccd266d023d5aabf3a90f56a0c7079629ab3838b8c11aa89e33ce17753c63",
+      "path": "assets/DsfParser-DKURU_0X.js",
+      "sha256": "ef455d63f2b2ed2c5b9f2203f0dd1c0966f5b94c07c447826486576df9775a99",
       "size": 2459
     },
     {
-      "path": "assets/FlacParser-BGy1BowR.js",
-      "sha256": "7b35fa492e4128b1e7f56ff4037709b95a71ed442a835b1dfd472ad484790163",
+      "path": "assets/FlacParser-BbM-1cyD.js",
+      "sha256": "3c2f4a5542a9937285133daadb3363fc23b191134b0024b62c6fb74158fe1c6b",
       "size": 6823
     },
     {
-      "path": "assets/ID3v2Parser-naZPmf0V.js",
-      "sha256": "4dd63720a206871e94feee5af48ce0c043f8965eead7b02cb6f64a7ce46fd212",
+      "path": "assets/ID3v2Parser-U6InCgi7.js",
+      "sha256": "2d8cf384bcae91de8f73908475071627844b982718043220d55c5e16e64b2909",
       "size": 10737
     },
     {
-      "path": "assets/MP4Parser-Dcap02cX.js",
-      "sha256": "91357a3a460356c0ea94396946a698be582f987dd3c0612496271ac084ca5838",
+      "path": "assets/MP4Parser-CA78XXc1.js",
+      "sha256": "068945a2d3c4f413789fb96cdb65f7034b2fcc95f778699656957b062b9b23f9",
       "size": 20317
     },
     {
-      "path": "assets/MatroskaParser-B0-Qajjq.js",
-      "sha256": "d3eb24341f5622a09383a8f324929a108fc71de3487db1df3872aa4c9e1f9625",
+      "path": "assets/MatroskaParser-_n3dvn22.js",
+      "sha256": "7cdac8a22e8ad6afec066dd9a9855cfb0a236eb38a8c50aebddf93e5c3c3584e",
       "size": 12144
     },
     {
-      "path": "assets/MpegParser-B4ehWoqv.js",
-      "sha256": "cc06d57900bef971b964388b74d86d885f132cecbf2e8303386db518cdd008cd",
+      "path": "assets/MpegParser-CuEieCvW.js",
+      "sha256": "2435ce660fe923b0ad31c951d00da519a778d528cdd82f237e5529a4c17c11fa",
       "size": 12597
     },
     {
-      "path": "assets/MusepackParser-DyNslNfA.js",
-      "sha256": "8b79e608245d4b9762e890c8596fb54f82b2ecca2a5f1a0183a29bb3b91e80d9",
+      "path": "assets/MusepackParser-BGOYPz8R.js",
+      "sha256": "e89e7b66aa633a71fa0a8d5118fbba2e4f54646ee07fd5a5cc5c84de933c3b94",
       "size": 5485
     },
     {
-      "path": "assets/OggParser-Dm2WRQzS.js",
-      "sha256": "216828f700f1e1a212b7597cd1c4110772dc0131df2200dfaa26eab65e8dd108",
+      "path": "assets/OggParser-ByzCiYUl.js",
+      "sha256": "d65e9422318008d6c24da17497ba103af6844a889375624c3012ccef0726b687",
       "size": 7788
     },
     {
-      "path": "assets/WavPackParser-DT6aArrA.js",
-      "sha256": "0b8c0232909639d29e1082147822f6847df6d73bd8300bc0c71f90fc67e584a5",
+      "path": "assets/WavPackParser-DWPsxLG8.js",
+      "sha256": "781b9272975dc09072c6e9ea8b4b436d380f2a0245c4ea3b973e28bfadedb87c",
       "size": 3424
     },
     {
-      "path": "assets/WaveParser-DGl9P-sO.js",
-      "sha256": "a3cb5985da23326823937f6b21db61c7ce2f8a1e964944f2971e06453b8b6188",
+      "path": "assets/WaveParser-CowltyVN.js",
+      "sha256": "8e20abe5acdc57888b675c0764b41b4d228b1fa5a998cf92c9006544545da1a8",
       "size": 6545
-    },
-    {
-      "path": "assets/index-BTpActi7.js",
-      "sha256": "3ea859ca82ac1e4ebd003baad4fec5223b7e05265cdcc19fd7c96e1bc2ae1aeb",
-      "size": 528425
     },
     {
       "path": "assets/index-De1LJIAg.css",
       "sha256": "0f7a4f13bdccb83a0caa3c89251497b9b7925bfe38a6cc068051051f48a6714d",
       "size": 20887
+    },
+    {
+      "path": "assets/index-QNN8Wtj3.js",
+      "sha256": "45441664a3a9ce1011258645e7a59c948c2d0675a4bbffb82bc94885b82e228b",
+      "size": 531627
     },
     {
       "path": "assets/workbox-window.prod.es5-Bd17z0YL.js",
@@ -122,7 +122,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "2acb68a54a4b83d8fd42a7b33b4165e29fbb9b410a86a277c0a7bbe8061853ac",
+      "sha256": "9ed0a23736d334ba033ba1565425d4bc58fb49bb56d39291f1f53e5996e44200",
       "size": 1056
     },
     {
@@ -212,7 +212,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "796555526ea3ae1bd2736410bc217660d8f9ba271da65610f9cf44a4f128c5eb",
+      "sha256": "c836b9f17ef621abfa40ccbba2ccc9cc302a5524572ead2ce282a9e327b6a831",
       "size": 5329
     },
     {
