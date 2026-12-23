@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.12.4",
-  "minNativeVersionCode": 26,
-  "publishedAt": "2026-12-23T11:47:16.625Z",
-  "notes": "Fixes scrolling on every tab, and shows new updates as soon as you open the app",
+  "version": "2.13.0",
+  "minNativeVersionCode": 27,
+  "publishedAt": "2026-12-23T12:17:52.476Z",
+  "notes": "New home-screen widgets with refresh buttons, and a cleaner Today card",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-BgjaNwR6.css",
-      "sha256": "55594f17f19cc7fa145db9ac59769153b4bcc34d1b9e8a0d60487059f1c56a9e",
-      "size": 18622
+      "path": "assets/index-BWFAzn0Y.css",
+      "sha256": "88c39bbfdeab15598223bdd208e0d0b59233ecc07831c5868e9123b46faaf8ba",
+      "size": 19104
     },
     {
-      "path": "assets/index-jDxSNXTs.js",
-      "sha256": "f33ccbcb85eb706a856125ce2a2eb445558d6413e8225a8aa178d5abea1e4733",
-      "size": 363886
+      "path": "assets/index-Cyyr1mEc.js",
+      "sha256": "219787c35528cb6498fd61a25afe0a54b8af82437dfc00650342fba24b91381d",
+      "size": 366111
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "4934d00bff379ad26fce497b804958bebfcab8398ac64dcffaa3d3f1736f577b",
+      "sha256": "1772b0865f6aee6fa53ad510cabac721f960b3c5b6aecca4b531a1933eb2a140",
       "size": 698
     },
     {

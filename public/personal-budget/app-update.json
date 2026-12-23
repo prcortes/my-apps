@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 26,
-  "versionName": "2.12.4",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-26.apk",
-  "sha256": "d4913f79372a5437839442444ea528964a9cb6d07e791c4ed449991ed7d2414f",
-  "size": 4225573,
-  "notes": "Fixes scrolling on every tab, and shows new updates as soon as you open the app"
+  "versionCode": 27,
+  "versionName": "2.13.0",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-27.apk",
+  "sha256": "b8a9ac70d4722bc2491a2ccb84754dadbf01c6720419a3bf8bb82e916102bcc1",
+  "size": 4238645,
+  "notes": "New home-screen widgets with refresh buttons, and a cleaner Today card"
 }
