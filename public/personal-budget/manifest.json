@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.12.2",
-  "minNativeVersionCode": 24,
-  "publishedAt": "2026-12-23T11:23:35.451Z",
-  "notes": "Switches in Settings, Save no longer covers the last row, bank totals count only cash accounts",
+  "version": "2.12.3",
+  "minNativeVersionCode": 25,
+  "publishedAt": "2026-12-23T11:34:21.347Z",
+  "notes": "Pull to sync fixed with a progress ring, Safe to spend is now weekly, switches in Settings",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-0VOy1otJ.css",
-      "sha256": "dea4ff73b256509c1f9c2ad8358e41bb4fff927d4b1deb0286136b8f2807f479",
-      "size": 18462
+      "path": "assets/index-BSuRfmGC.js",
+      "sha256": "876be7c600593fbb0937008a0ba35d2c99d04d3ac8bf70ab7fb55ca0a8a05671",
+      "size": 362614
     },
     {
-      "path": "assets/index-DAEdpU1R.js",
-      "sha256": "e362242fbba9442c0e671a401020041547ba464d7e9c5b79e4d3f52f71abff85",
-      "size": 359509
+      "path": "assets/index-CLQ2p3Uy.css",
+      "sha256": "3a20685fdef595d8c729cb19c1c279540c7eba859b6524c1aec5224ed70846b9",
+      "size": 18627
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "ef96932e2180c782a2a2602303e14b1fa9f137be14111c70a80bdf36208e8975",
+      "sha256": "d69b95e1f609b4564030de5cb3762a9d59d892a1ad1c890995d32452aa2cfab1",
       "size": 698
     },
     {
