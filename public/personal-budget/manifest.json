@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.14.5",
+  "version": "2.14.6",
   "minNativeVersionCode": 42,
-  "publishedAt": "2026-12-23T21:04:09.788Z",
-  "notes": "Weekly allowance through Sunday with bill timing guard, updated widgets and calculation fixes.",
+  "publishedAt": "2026-12-23T21:16:37.854Z",
+  "notes": "Month-end one-time debt payoff planner with cash reserve and strategy comparison; tap Cash on hand for all balances.",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -16,9 +16,9 @@
       "size": 24479
     },
     {
-      "path": "assets/index-e53EufrH.js",
-      "sha256": "173602a5498d7aee1c19c7958776c82408af5d493288cfac9712aa93a3b21952",
-      "size": 433371
+      "path": "assets/index-CXIrurN8.js",
+      "sha256": "2875760e2b40c7f6c4746ef812201cc0cd72626181a1366841a08d46b69ca2ab",
+      "size": 446774
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "e0c4dc1e770c2130ac217d5446614ed0528ac8a10bab22d21e028aa93f1c8e64",
+      "sha256": "dd29012e4818203df23585d14a9511b3d13729f64a7f1e3a085a3b5b2672cd12",
       "size": 679
     },
     {
