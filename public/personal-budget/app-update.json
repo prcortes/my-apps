@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 14,
-  "versionName": "2.7.1",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-14.apk",
-  "sha256": "a5a25d5bfd3a153d73778b9f2bdd15ced48234cbb7cebc92248093e2106e6702",
-  "size": 4160592,
-  "notes": "Bank balances and transactions through Plaid, Uber Pro Card, no built-in data"
+  "versionCode": 17,
+  "versionName": "2.10.0",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-17.apk",
+  "sha256": "2b3a9193a8f84832d79e58b3a393808a6776a3727948ae44ce770b5623435b34",
+  "size": 4210469,
+  "notes": "Today card, 14-day cash line, new look, planning tools, bank sign-in alerts, search, fingerprint lock, backup"
 }

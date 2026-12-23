@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.7.1",
-  "minNativeVersionCode": 14,
-  "publishedAt": "2026-12-23T08:49:08.907Z",
-  "notes": "Bank balances and transactions through Plaid, Uber Pro Card, no built-in data",
+  "version": "2.10.0",
+  "minNativeVersionCode": 17,
+  "publishedAt": "2026-12-23T09:36:58.680Z",
+  "notes": "Today card, 14-day cash line, new look, planning tools, bank sign-in alerts, search, fingerprint lock, backup",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,19 @@
       "size": 13583
     },
     {
-      "path": "assets/index-BgQKuShf.js",
-      "sha256": "64a54736284905959575112786d7ffb93238e291f8807d340334cfc55a4e8d74",
-      "size": 277873
+      "path": "assets/index-BrRfXWzM.js",
+      "sha256": "fa1aa0bb85c046d3bbb3dd1fccec8e2b870d33de455d274437f3d46ad13d67d0",
+      "size": 329411
     },
     {
-      "path": "assets/index-C-S2Pir8.css",
-      "sha256": "2d9b98127b3b90fc3cb274ccad5192e1efdac8dba16d831438f02ca93a7ca20a",
-      "size": 13403
+      "path": "assets/index-DOlVaDYz.css",
+      "sha256": "bab25a4cc1743acfee43eb3b453b3ba5ad3481f5e1c15c3ac85013a7c63b816f",
+      "size": 14683
+    },
+    {
+      "path": "assets/manrope-latin-DWCg7QaS.woff2",
+      "sha256": "a0cd04396ebb6c14ca921e96fd9b3604cbce16c22bc793bdbda8c487dc75865c",
+      "size": 21160
     },
     {
       "path": "favicon.png",
@@ -32,8 +37,13 @@
     },
     {
       "path": "index.html",
-      "sha256": "fe1b2bacebed45841c42aec287fa3ea9068d688a0cf75df629791eaffcb070dd",
+      "sha256": "cb403d1089fcab4dc3d82b95965df7a98e6c1e6345cfccdf3cbaeb5682a61474",
       "size": 698
+    },
+    {
+      "path": "licenses/OFL-Manrope.txt",
+      "sha256": "4b8929f05a122b7abb9059501dc7dc4df86f8c97d5a1769d60d82cf2d2795dde",
+      "size": 4480
     }
   ]
 }
