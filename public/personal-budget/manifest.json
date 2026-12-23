@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.14.6",
-  "minNativeVersionCode": 42,
-  "publishedAt": "2026-12-23T21:16:37.854Z",
-  "notes": "Month-end one-time debt payoff planner with cash reserve and strategy comparison; tap Cash on hand for all balances.",
+  "version": "2.14.7",
+  "minNativeVersionCode": 43,
+  "publishedAt": "2026-12-23T21:49:47.393Z",
+  "notes": "Weekly recurring expense predictions and tappable safe-to-spend breakdown.",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
+      "path": "assets/index-C0soaCIi.js",
+      "sha256": "e72e622ab335932fa097daafe435cc2418a5be1efe54909d08f4d8f0079ea3e0",
+      "size": 449156
+    },
+    {
       "path": "assets/index-C89ua0Cf.css",
       "sha256": "e7a373018f688166b79b47e3bdf92313d93ac7df433cc9a2eba29116e7d24988",
       "size": 24479
-    },
-    {
-      "path": "assets/index-CXIrurN8.js",
-      "sha256": "2875760e2b40c7f6c4746ef812201cc0cd72626181a1366841a08d46b69ca2ab",
-      "size": 446774
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "dd29012e4818203df23585d14a9511b3d13729f64a7f1e3a085a3b5b2672cd12",
+      "sha256": "f35ac353c6fefbeeaac4e580be53cb001634b8b1fc65cf4be1c66e7b181bb75a",
       "size": 679
     },
     {
