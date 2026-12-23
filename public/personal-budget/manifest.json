@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.11.0",
-  "minNativeVersionCode": 20,
-  "publishedAt": "2026-12-23T10:30:09.595Z",
-  "notes": "Budget tab as cards with a tap panel, separate cards per bank account, savings left out of cash",
+  "version": "2.12.0",
+  "minNativeVersionCode": 22,
+  "publishedAt": "2026-12-23T11:01:30.738Z",
+  "notes": "Simpler Home, new Cash flow card, tap a month to see its purchases, Ally accounts on one card",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-WYBaAiKl.js",
-      "sha256": "4f02afd26458e0283b0372a60473e23267cb298cbfc8f0a28ee935832e32a21a",
-      "size": 351732
+      "path": "assets/index-BgR4UvkN.css",
+      "sha256": "6b3c330acb092a324999a4b72c9e1c29a3c309a35b524c161afeb108e3dd99a6",
+      "size": 17131
     },
     {
-      "path": "assets/index-_KWmQyvR.css",
-      "sha256": "c95255647e82170d38506fbfa7c8094efe858461a680e1ce4f6af9fcfef944f6",
-      "size": 16011
+      "path": "assets/index-I6M41HlH.js",
+      "sha256": "dd38a1b55d976ccabd51ffd1ed71a8826191ac24e7ee88c6ac9a5e95d91f17f0",
+      "size": 357699
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "72558fd6731503b9061d5feffb44c2e6a937ffd064adbae30f2b33c65355dcc2",
+      "sha256": "ffa12d7d47aae60ae4a80371daa819a21c2eb244ed607d160df8f9933928daca",
       "size": 698
     },
     {

@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 20,
-  "versionName": "2.11.0",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-20.apk",
-  "sha256": "5b327a3f666a0a246dd43ffaf2014528fa3a3c5d1fa8efdeee25ba9adb9a1b2a",
-  "size": 4220285,
-  "notes": "Budget tab as cards with a tap panel, separate cards per bank account, savings left out of cash"
+  "versionCode": 22,
+  "versionName": "2.12.0",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-22.apk",
+  "sha256": "78d78f1765f354b1e2ee94aee6afd97d3f6982e389c5b5ef0bb0563b62b29f49",
+  "size": 4222017,
+  "notes": "Simpler Home, new Cash flow card, tap a month to see its purchases, Ally accounts on one card"
 }
