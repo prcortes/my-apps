@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "0.1.32",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.32-test.apk",
-  "sha256": "c3e21e694200be0d447a580756535c1a640a7798e94de6c88b90c1d184ac4129",
-  "releaseNotes": "Chicago street drop-offs can now be rated. The app looks up the drop-off street with your phone's own address service and uses your own waits in the nearest known area, up to 5 miles away, shown as near Pilsen. Only the drop-off text is sent, and it is free. If the street isn't found quickly, it says Not rated. Your data stays.",
-  "publishedAt": "2026-12-22T23:46:29Z"
+  "versionCode": 34,
+  "versionName": "0.1.33",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.33-test.apk",
+  "sha256": "a5f4580b13bd4ea0453870450e0a0ebac811730cc903e279a826a260681cb3de",
+  "releaseNotes": "Same features, less work for your phone: lighter history, screen reading and screenshots, and location stops when the analyzer is off and the app is closed.",
+  "publishedAt": "2026-12-23T02:53:20Z"
 }
