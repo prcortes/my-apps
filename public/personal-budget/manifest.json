@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.12.1",
-  "minNativeVersionCode": 23,
-  "publishedAt": "2026-12-23T11:14:07.215Z",
-  "notes": "Settings in groups, full-width account cards, update check when you open the app, longer pull to sync",
+  "version": "2.12.2",
+  "minNativeVersionCode": 24,
+  "publishedAt": "2026-12-23T11:23:35.451Z",
+  "notes": "Switches in Settings, Save no longer covers the last row, bank totals count only cash accounts",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-B0SRk9LB.js",
-      "sha256": "29eaec33ff9232f4bb96275b73a013da23dfd65648da6370630ed238f61231f7",
-      "size": 359192
+      "path": "assets/index-0VOy1otJ.css",
+      "sha256": "dea4ff73b256509c1f9c2ad8358e41bb4fff927d4b1deb0286136b8f2807f479",
+      "size": 18462
     },
     {
-      "path": "assets/index-CqhKJ-_S.css",
-      "sha256": "007e0b064a9b97a7f4fdfde5f1c2093bbf82dba0bedb54893b713c6beef2c5ff",
-      "size": 17423
+      "path": "assets/index-DAEdpU1R.js",
+      "sha256": "e362242fbba9442c0e671a401020041547ba464d7e9c5b79e4d3f52f71abff85",
+      "size": 359509
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "385eb20a4140d17cdea522ef97d80837d1a44a39417faa5e00ee19d8510dd635",
+      "sha256": "ef96932e2180c782a2a2602303e14b1fa9f137be14111c70a80bdf36208e8975",
       "size": 698
     },
     {

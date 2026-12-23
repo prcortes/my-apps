@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 23,
-  "versionName": "2.12.1",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-23.apk",
-  "sha256": "2b35e7bb0d0f656f38e41fb768904aaf9e9e7ead4e1eb3daca14cca7416148f5",
-  "size": 4223701,
-  "notes": "Settings in groups, full-width account cards, update check when you open the app, longer pull to sync"
+  "versionCode": 24,
+  "versionName": "2.12.2",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-24.apk",
+  "sha256": "a13f45f0e2c87e17423e27b5182c89a6b3170686472896bdff8993193d7b1b74",
+  "size": 4223977,
+  "notes": "Switches in Settings, Save no longer covers the last row, bank totals count only cash accounts"
 }
