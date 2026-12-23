@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "0.1.34",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.34-test.apk",
-  "sha256": "972453ad08675f2caf3e2caca146fe88138e836f8a7d05fa4bbde0e612142358",
-  "releaseNotes": "Takes the other app offline more reliably when you accept a trip: waits for it to load, checks it went offline, tries once more, then tells you. During a trip, the offer banner stays below the Uber and Lyft directions. Saves a small action log with your offer pictures.",
-  "publishedAt": "2026-12-23T03:51:14Z"
+  "versionCode": 36,
+  "versionName": "0.1.35",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.35-test.apk",
+  "sha256": "701a72d58550fcb727efa3ad47342b46f8ada04278daf66b7971a5d7f54cebfb",
+  "releaseNotes": "The offer banner stays off Uber's card and closes when the offer ends. Uber ignores app taps, so RideAnalyzer no longer tries: tap the X beside the SKIP marker. Taking an app online or offline while you drive now uses a notification you tap. Each offer is saved once and read more accurately. New: Send to developer saves a day's log and pictures to Google Drive.",
+  "publishedAt": "2026-12-23T07:17:49Z"
 }
