@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 17,
-  "versionName": "2.10.0",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-17.apk",
-  "sha256": "2b3a9193a8f84832d79e58b3a393808a6776a3727948ae44ce770b5623435b34",
-  "size": 4210469,
-  "notes": "Today card, 14-day cash line, new look, planning tools, bank sign-in alerts, search, fingerprint lock, backup"
+  "versionCode": 18,
+  "versionName": "2.10.1",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-18.apk",
+  "sha256": "57297f5a9252b2dc8d3aa1a06ff04233027ce841ed761275570622defd8d51e1",
+  "size": 4215561,
+  "notes": "Budget suggestions fixed with Accept and Reject, clearer categories, more merchant logos"
 }

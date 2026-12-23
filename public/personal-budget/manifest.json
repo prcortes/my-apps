@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.10.0",
-  "minNativeVersionCode": 17,
-  "publishedAt": "2026-12-23T09:36:58.680Z",
-  "notes": "Today card, 14-day cash line, new look, planning tools, bank sign-in alerts, search, fingerprint lock, backup",
+  "version": "2.10.1",
+  "minNativeVersionCode": 18,
+  "publishedAt": "2026-12-23T10:06:43.498Z",
+  "notes": "Budget suggestions fixed with Accept and Reject, clearer categories, more merchant logos",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,9 +11,9 @@
       "size": 13583
     },
     {
-      "path": "assets/index-BrRfXWzM.js",
-      "sha256": "fa1aa0bb85c046d3bbb3dd1fccec8e2b870d33de455d274437f3d46ad13d67d0",
-      "size": 329411
+      "path": "assets/index-BuNI-FZZ.js",
+      "sha256": "c5975a6510828f2e9d93fe1a54a676c1205bcdfab65b631a68310fea855c7511",
+      "size": 343226
     },
     {
       "path": "assets/index-DOlVaDYz.css",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "cb403d1089fcab4dc3d82b95965df7a98e6c1e6345cfccdf3cbaeb5682a61474",
+      "sha256": "18c8841512656461cc951f4a2ae15d051ce6fff32ecb4be5101959a78486c758",
       "size": 698
     },
     {
