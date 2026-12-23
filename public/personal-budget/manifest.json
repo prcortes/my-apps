@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.13.6",
-  "minNativeVersionCode": 33,
-  "publishedAt": "2026-12-23T13:04:42.661Z",
-  "notes": "Simpler Budget tab: one line per category, closest to its limit first, groups that fold, and all suggestions in one place",
+  "version": "2.13.7",
+  "minNativeVersionCode": 34,
+  "publishedAt": "2026-12-23T13:13:55.275Z",
+  "notes": "Tap a bank card and it lifts out over Home with its balance and last 10 transactions",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-BDtOpoJd.js",
-      "sha256": "e077aca1a22d94165700b8a5a73d337bf783feb7929ad924e1a260d950fef88d",
-      "size": 397178
+      "path": "assets/index-BsC8zFhK.js",
+      "sha256": "e3bc6c880f6fe1a3d5c4ac0dc2fa93a67d23901a6be4d6a8be5b58559131ec1e",
+      "size": 399801
     },
     {
-      "path": "assets/index-Dt3R4yfX.css",
-      "sha256": "29559070b39dbf8e09feab706c36592023981f8134432c7a67c860b6ae4e91f9",
-      "size": 20051
+      "path": "assets/index-Da3X8Lrr.css",
+      "sha256": "8a72a62b26153e313504d3bee6c1fd95c59e6a8a35242c090d740b4706af2549",
+      "size": 21099
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "0ac8ae783cf7d2c56b8d3ba4c9f7426689568134adfd32cffe1af3854199ef3d",
+      "sha256": "1adcf6ce036f02b03afcc9ff1066daefffa58916eb287df2d5fa4da94d1659ce",
       "size": 679
     },
     {

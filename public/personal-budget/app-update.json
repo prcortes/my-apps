@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 33,
-  "versionName": "2.13.6",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-33.apk",
-  "sha256": "cd2416c5cb8c93757d044bfd48f5eead2c42be4bab922838b2b728e01354f722",
-  "size": 4250897,
-  "notes": "Simpler Budget tab: one line per category, closest to its limit first, groups that fold, and all suggestions in one place"
+  "versionCode": 34,
+  "versionName": "2.13.7",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-34.apk",
+  "sha256": "02871dbf148ff35f7d45d74414e26556788d2b286567c7597eee68b727d1d065",
+  "size": 4251913,
+  "notes": "Tap a bank card and it lifts out over Home with its balance and last 10 transactions"
 }
