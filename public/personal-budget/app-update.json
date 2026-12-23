@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 40,
-  "versionName": "2.14.3",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-40.apk",
-  "sha256": "755f071f62a92c1d105df6b30fad4079ef037de126709b76360ec7ee6865c6e4",
-  "size": 4314256,
-  "notes": "Fix stuck launcher notification badges: opening the app acknowledges existing reminders, and new reminders resume when the app is in the background."
+  "versionCode": 41,
+  "versionName": "2.14.4",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-41.apk",
+  "sha256": "3a7fa65bcb87f51e211a2957648517d16dbb39b79c04c115e2a468c36506340d",
+  "size": 4318352,
+  "notes": "Restores the complete redesigned Personal Budget 2.14.2 interface and retains the notification badge fix. No data or settings reset."
 }
