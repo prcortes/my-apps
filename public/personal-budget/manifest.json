@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.14.1",
-  "minNativeVersionCode": 38,
-  "publishedAt": "2026-12-23T18:20:21.452Z",
-  "notes": "One bank charge no longer marks a bill paid in two months; past-due bills say Overdue; Hide amounts covers bill and account lines. Plus the new look on every tab and mark paid with Undo.",
+  "version": "2.14.2",
+  "minNativeVersionCode": 39,
+  "publishedAt": "2026-12-23T19:54:39.376Z",
+  "notes": "Reliability update: posted-only totals, conservative matching, carryover reserves, cash-backed spending, dismissible warnings, safer credential storage.",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-CGjC98ot.css",
-      "sha256": "e5f4c89ac9859035881912b897e0fac4fdef29148a1c643bbf76cbf0045f5a56",
-      "size": 23076
+      "path": "assets/index-C89ua0Cf.css",
+      "sha256": "e7a373018f688166b79b47e3bdf92313d93ac7df433cc9a2eba29116e7d24988",
+      "size": 24479
     },
     {
-      "path": "assets/index-OGZAlJ1E.js",
-      "sha256": "1b369123a367a55c3e99af17518dbbe63597d8b80ad7ecf71140564d9577e25b",
-      "size": 418570
+      "path": "assets/index-D076D_MH.js",
+      "sha256": "c90d6e29a58138acfae64c571b44aab16488bb8149a587f3d9624d6d90c1aa91",
+      "size": 431014
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "e10305301d058d6421be69f58b71dbfedc52aa81af6acd7bc456abbb588b3d85",
+      "sha256": "665df0c9c5f86de7bb0152598a23b31dc6069dbe594dba6064473c3a05316ed6",
       "size": 679
     },
     {

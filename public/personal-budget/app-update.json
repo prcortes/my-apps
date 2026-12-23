@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 38,
-  "versionName": "2.14.1",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-38.apk",
-  "sha256": "cc59be70ac02cc2bb1ac385d5262a73f2e20b91433c5f9219b41593249c17318",
-  "size": 4267333,
-  "notes": "One bank charge no longer marks a bill paid in two months; past-due bills say Overdue; Hide amounts covers bill and account lines. Plus the new look on every tab and mark paid with Undo."
+  "versionCode": 39,
+  "versionName": "2.14.2",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-39.apk",
+  "sha256": "e6f3cd6eab674b9fc9eab0cdf32fcb01e609eda26ce9d6de01c669fb77a9dc6a",
+  "size": 4318352,
+  "notes": "Reliability update: posted-only totals, conservative matching, carryover reserves, cash-backed spending, dismissible warnings, safer credential storage."
 }
