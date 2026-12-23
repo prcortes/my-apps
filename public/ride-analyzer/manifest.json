@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "0.1.33",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.33-test.apk",
-  "sha256": "a5f4580b13bd4ea0453870450e0a0ebac811730cc903e279a826a260681cb3de",
-  "releaseNotes": "Same features, less work for your phone: lighter history, screen reading and screenshots, and location stops when the analyzer is off and the app is closed.",
-  "publishedAt": "2026-12-23T02:53:20Z"
+  "versionCode": 35,
+  "versionName": "0.1.34",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.34-test.apk",
+  "sha256": "972453ad08675f2caf3e2caca146fe88138e836f8a7d05fa4bbde0e612142358",
+  "releaseNotes": "Takes the other app offline more reliably when you accept a trip: waits for it to load, checks it went offline, tries once more, then tells you. During a trip, the offer banner stays below the Uber and Lyft directions. Saves a small action log with your offer pictures.",
+  "publishedAt": "2026-12-23T03:51:14Z"
 }
