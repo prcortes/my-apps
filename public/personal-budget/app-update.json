@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 25,
-  "versionName": "2.12.3",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-25.apk",
-  "sha256": "62fd52381d4ebd9d931fe1696517a93a1fc1fdbf9de593093550d8ae2072fa1f",
-  "size": 4224933,
-  "notes": "Pull to sync fixed with a progress ring, Safe to spend is now weekly, switches in Settings"
+  "versionCode": 26,
+  "versionName": "2.12.4",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-26.apk",
+  "sha256": "d4913f79372a5437839442444ea528964a9cb6d07e791c4ed449991ed7d2414f",
+  "size": 4225573,
+  "notes": "Fixes scrolling on every tab, and shows new updates as soon as you open the app"
 }
