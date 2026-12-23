@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 34,
-  "versionName": "2.13.7",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-34.apk",
-  "sha256": "02871dbf148ff35f7d45d74414e26556788d2b286567c7597eee68b727d1d065",
-  "size": 4251913,
-  "notes": "Tap a bank card and it lifts out over Home with its balance and last 10 transactions"
+  "versionCode": 35,
+  "versionName": "2.13.8",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-35.apk",
+  "sha256": "a587f47bb796864d0e485b8122e83f4699a2ef823b7e3649b50c52bdeec56c3e",
+  "size": 4252341,
+  "notes": "Overview widget redesigned: safe to spend today, last 7 days, next bill and bigger buttons. If yours looks cut off, drag it to 4 rows tall"
 }

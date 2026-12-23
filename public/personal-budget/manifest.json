@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.13.7",
-  "minNativeVersionCode": 34,
-  "publishedAt": "2026-12-23T13:13:55.275Z",
-  "notes": "Tap a bank card and it lifts out over Home with its balance and last 10 transactions",
+  "version": "2.13.8",
+  "minNativeVersionCode": 35,
+  "publishedAt": "2026-12-23T13:21:08.671Z",
+  "notes": "Overview widget redesigned: safe to spend today, last 7 days, next bill and bigger buttons. If yours looks cut off, drag it to 4 rows tall",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-BsC8zFhK.js",
-      "sha256": "e3bc6c880f6fe1a3d5c4ac0dc2fa93a67d23901a6be4d6a8be5b58559131ec1e",
-      "size": 399801
-    },
-    {
       "path": "assets/index-Da3X8Lrr.css",
       "sha256": "8a72a62b26153e313504d3bee6c1fd95c59e6a8a35242c090d740b4706af2549",
       "size": 21099
+    },
+    {
+      "path": "assets/index-mERLittR.js",
+      "sha256": "fb7d308588d618cfd6f5f532d3f6f7fdabf4c77ff179d3b056e3ba7cb4024879",
+      "size": 399801
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "1adcf6ce036f02b03afcc9ff1066daefffa58916eb287df2d5fa4da94d1659ce",
+      "sha256": "3188f2887cf0f51a51ae0e11957a1a40e276e018c93b363f1166b56728cda973",
       "size": 679
     },
     {
