@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "0.1.35",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.35-test.apk",
-  "sha256": "701a72d58550fcb727efa3ad47342b46f8ada04278daf66b7971a5d7f54cebfb",
-  "releaseNotes": "The offer banner stays off Uber's card and closes when the offer ends. Uber ignores app taps, so RideAnalyzer no longer tries: tap the X beside the SKIP marker. Taking an app online or offline while you drive now uses a notification you tap. Each offer is saved once and read more accurately. New: Send to developer saves a day's log and pictures to Google Drive.",
-  "publishedAt": "2026-12-23T07:17:49Z"
+  "versionCode": 37,
+  "versionName": "0.1.36",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.36-test.apk",
+  "sha256": "2807f0b2f738b12f3bac6fc1638ffd5b8b107d28dd9c290a8d9711ca4641d9c7",
+  "releaseNotes": "The offer banner now covers the whole Uber or Lyft offer card, down to just above Accept. Tap the banner to hide it and see the card and its X. Lyft offers that arrive during a trip (Add to queue) are now graded too, and SKIP ones are declined like other Lyft offers.",
+  "publishedAt": "2026-12-23T09:50:41Z"
 }
