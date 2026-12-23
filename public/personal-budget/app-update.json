@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 27,
-  "versionName": "2.13.0",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-27.apk",
-  "sha256": "b8a9ac70d4722bc2491a2ccb84754dadbf01c6720419a3bf8bb82e916102bcc1",
-  "size": 4238645,
-  "notes": "New home-screen widgets with refresh buttons, and a cleaner Today card"
+  "versionCode": 32,
+  "versionName": "2.13.5",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-32.apk",
+  "sha256": "02620c7f06855a4c2f778607f5d136a82b3038ac6bee20b3b32a932231b88e43",
+  "size": 4250421,
+  "notes": "Add, rename and delete categories, bank cards that flip to recent purchases, category icons on bills, and widgets that are no longer stretched"
 }
