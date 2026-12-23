@@ -1,0 +1,9 @@
+{
+  "app": "audioshelf",
+  "versionCode": 10,
+  "versionName": "1.7.3",
+  "url": "https://prcortes.github.io/my-apps/audioshelf/audioshelf-10.apk",
+  "sha256": "7676db9b281cc6a5d3464150528a058520c37e3a085f8d6ccafb8658e31ec175",
+  "size": 7061682,
+  "notes": "Player and car mode, safer restore and progress, downloads, queue, character protection and widget design."
+}
