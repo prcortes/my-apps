@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 41,
-  "versionName": "2.14.4",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-41.apk",
-  "sha256": "3a7fa65bcb87f51e211a2957648517d16dbb39b79c04c115e2a468c36506340d",
-  "size": 4318352,
-  "notes": "Restores the complete redesigned Personal Budget 2.14.2 interface and retains the notification badge fix. No data or settings reset."
+  "versionCode": 42,
+  "versionName": "2.14.5",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-42.apk",
+  "sha256": "9063eabefd19ad3a295476a03aeb33ee92642b05ff34f925e207214ca18c8ef0",
+  "size": 4322448,
+  "notes": "Weekly allowance through Sunday with bill timing guard, updated widgets and calculation fixes."
 }

@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.14.2",
-  "minNativeVersionCode": 39,
-  "publishedAt": "2026-12-23T19:54:39.376Z",
-  "notes": "Reliability update: posted-only totals, conservative matching, carryover reserves, cash-backed spending, dismissible warnings, safer credential storage.",
+  "version": "2.14.5",
+  "minNativeVersionCode": 42,
+  "publishedAt": "2026-12-23T21:04:09.788Z",
+  "notes": "Weekly allowance through Sunday with bill timing guard, updated widgets and calculation fixes.",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -16,9 +16,9 @@
       "size": 24479
     },
     {
-      "path": "assets/index-D076D_MH.js",
-      "sha256": "c90d6e29a58138acfae64c571b44aab16488bb8149a587f3d9624d6d90c1aa91",
-      "size": 431014
+      "path": "assets/index-e53EufrH.js",
+      "sha256": "173602a5498d7aee1c19c7958776c82408af5d493288cfac9712aa93a3b21952",
+      "size": 433371
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "665df0c9c5f86de7bb0152598a23b31dc6069dbe594dba6064473c3a05316ed6",
+      "sha256": "e0c4dc1e770c2130ac217d5446614ed0528ac8a10bab22d21e028aa93f1c8e64",
       "size": 679
     },
     {
