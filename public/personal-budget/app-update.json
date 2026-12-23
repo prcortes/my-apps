@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 32,
-  "versionName": "2.13.5",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-32.apk",
-  "sha256": "02620c7f06855a4c2f778607f5d136a82b3038ac6bee20b3b32a932231b88e43",
-  "size": 4250421,
-  "notes": "Add, rename and delete categories, bank cards that flip to recent purchases, category icons on bills, and widgets that are no longer stretched"
+  "versionCode": 33,
+  "versionName": "2.13.6",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-33.apk",
+  "sha256": "cd2416c5cb8c93757d044bfd48f5eead2c42be4bab922838b2b728e01354f722",
+  "size": 4250897,
+  "notes": "Simpler Budget tab: one line per category, closest to its limit first, groups that fold, and all suggestions in one place"
 }

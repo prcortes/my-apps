@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.13.5",
-  "minNativeVersionCode": 32,
-  "publishedAt": "2026-12-23T12:50:11.125Z",
-  "notes": "Add, rename and delete categories, bank cards that flip to recent purchases, category icons on bills, and widgets that are no longer stretched",
+  "version": "2.13.6",
+  "minNativeVersionCode": 33,
+  "publishedAt": "2026-12-23T13:04:42.661Z",
+  "notes": "Simpler Budget tab: one line per category, closest to its limit first, groups that fold, and all suggestions in one place",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-CSum8WOf.css",
-      "sha256": "338a5ecb06c83fddeeb7c08de9dd575dbb46196d695bd992a3942ec548939da9",
-      "size": 19944
+      "path": "assets/index-BDtOpoJd.js",
+      "sha256": "e077aca1a22d94165700b8a5a73d337bf783feb7929ad924e1a260d950fef88d",
+      "size": 397178
     },
     {
-      "path": "assets/index-NuSE4cAo.js",
-      "sha256": "1c78b0b2b9f63e5b696003a04c4e46bef1aa8bdbe615eb8a775eda4ef043c9c2",
-      "size": 394072
+      "path": "assets/index-Dt3R4yfX.css",
+      "sha256": "29559070b39dbf8e09feab706c36592023981f8134432c7a67c860b6ae4e91f9",
+      "size": 20051
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "df564ad0a9fc1cda8dbb1b89eb45dca192e0229775146add338124eb3ed61857",
+      "sha256": "0ac8ae783cf7d2c56b8d3ba4c9f7426689568134adfd32cffe1af3854199ef3d",
       "size": 679
     },
     {
