@@ -1,9 +1,9 @@
 {
   "app": "audioshelf",
-  "versionCode": 10,
-  "versionName": "1.7.3",
-  "url": "https://prcortes.github.io/my-apps/audioshelf/audioshelf-10.apk",
-  "sha256": "7676db9b281cc6a5d3464150528a058520c37e3a085f8d6ccafb8658e31ec175",
-  "size": 7061682,
-  "notes": "Player and car mode, safer restore and progress, downloads, queue, character protection and widget design."
+  "versionCode": 11,
+  "versionName": "1.7.6",
+  "url": "https://prcortes.github.io/my-apps/audioshelf/audioshelf-11.apk",
+  "sha256": "d653312d5811c76823732ba1de96a53d17b80cefd54d60f41f300a4f8d0445f3",
+  "size": 7069874,
+  "notes": "Layout fixes for all five home-screen widgets, and a clearer sleep timer label."
 }

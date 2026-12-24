@@ -1,89 +1,89 @@
 {
   "app": "audioshelf",
-  "version": "1.7.5",
-  "minNativeVersionCode": 6,
-  "publishedAt": "2026-12-23T23:58:58.086Z",
-  "notes": "On-demand Drive audiobook audio and safe storage cleanup, linked folder management with automatic refresh, conservative duplicate migration preserving listening history; protects cache from stale metadata updates.",
+  "version": "1.7.6",
+  "minNativeVersionCode": 11,
+  "publishedAt": "2026-12-24T23:19:24.208Z",
+  "notes": "Layout fixes for all five home-screen widgets, and a clearer sleep timer label.",
   "files": [
     {
-      "path": "assets/AbstractID3Parser-B2iRCrTc.js",
-      "sha256": "ff4014f2f1752e26dcf56cfdc439b839355bfe512bdb9d559815b8b54aa51fb5",
+      "path": "assets/AbstractID3Parser-ExTYDwTd.js",
+      "sha256": "8146eddef5f53ee4c9f879f43792d175fa353a78ea54c0dda300ca64a60a21da",
       "size": 1010
     },
     {
-      "path": "assets/AiffParser-C4ClTL2q.js",
-      "sha256": "0f9c2c4d226f16659053743c8fae15eed2004ef7d09754927c89e20019c47b6a",
+      "path": "assets/AiffParser-CBbHheVn.js",
+      "sha256": "bcbac258110204bccf4cdb2f5e23474fcb3630e3a99ab38dabdb3d404daf401b",
       "size": 3568
     },
     {
-      "path": "assets/AsfParser-zV1p1hM3.js",
-      "sha256": "fa02a8fdc17245914b5e9e5a1353121e8818b84fc0e7d9e14fd94b2d40ba125e",
+      "path": "assets/AsfParser-CBVgmj04.js",
+      "sha256": "a3f51978fe645065e425643cbba48089f3101f1b0d084ccb93784369d68e223f",
       "size": 14823
     },
     {
-      "path": "assets/DsdiffParser-UOBZSDM4.js",
-      "sha256": "8ceef2b79e982aa0cefdae603e057dcd8807c8fe2230946a69c092d97aaac7cf",
+      "path": "assets/DsdiffParser-BG-yuSJD.js",
+      "sha256": "c90fd2a92538bc195d64ef4e82ba8db3f34d7a2387daedfc6b4c296f0fc361ca",
       "size": 3974
     },
     {
-      "path": "assets/DsfParser-BFGkUkWN.js",
-      "sha256": "48222b02ed124f244f446da05751f978261da681549a844ea52b5cc8995a34df",
+      "path": "assets/DsfParser-DignGtMh.js",
+      "sha256": "781a3463a864635a780fc6634acb1bb5f8bdecac5f234a38e1a67f896cbd824a",
       "size": 2459
     },
     {
-      "path": "assets/FlacParser-Ce3oJmAd.js",
-      "sha256": "2ffacb1599741be73080543e9d66b909ae1748dbba8f263ceb302713a4ab5eed",
+      "path": "assets/FlacParser-BZMvF0uj.js",
+      "sha256": "1b213e067eb2f4d8e27f220d1113b0fac67e22c5269ade3ad654de92d9977471",
       "size": 6823
     },
     {
-      "path": "assets/ID3v2Parser-B4uUGX-c.js",
-      "sha256": "cb089c584860b06c9319dfdfe08425630e206d4e15afa52435f9359089aadbf7",
+      "path": "assets/ID3v2Parser-DP9OWa7i.js",
+      "sha256": "2c420154a7967756c38bcfb03d698f34388683f41410b073c68168c614f1ece4",
       "size": 10737
     },
     {
-      "path": "assets/MP4Parser-CLCtB6vX.js",
-      "sha256": "3faa7721f6fa26f5baa2f1daeaead22ae2cf713ca8a478fb64f4c41815a838b6",
+      "path": "assets/MP4Parser-CcvLIqtF.js",
+      "sha256": "987057bdca8dec897ffc7d60f9189e16a8f95be5ea3bfce975c9ef29543b163a",
       "size": 20317
     },
     {
-      "path": "assets/MatroskaParser-DrHHPix2.js",
-      "sha256": "5a8d813a8b97461f6c5bb54bdba07e92da2356468a6d39f626a1683ecb5df198",
+      "path": "assets/MatroskaParser-DnBRJfgj.js",
+      "sha256": "78ff4101a9d9bd1e1e7ea40031e4cb27b20cd1b90af52aa8b2de584fe6358414",
       "size": 12144
     },
     {
-      "path": "assets/MpegParser-BK7OCMWd.js",
-      "sha256": "8d6db40bdeb3c8f3c5963d125b1633ccc2567f2843f2949353dd86400da473b4",
+      "path": "assets/MpegParser--2fmaRhl.js",
+      "sha256": "f773c692bb70629886919f3c1bb45c4c1f7317b120a131711677577112d8c184",
       "size": 12597
     },
     {
-      "path": "assets/MusepackParser-eJVL39Gf.js",
-      "sha256": "2f91e61c661ce6a7bc387283f54e05898f5d73cf355f0d41116ad0433336e52f",
+      "path": "assets/MusepackParser-CclEFbrx.js",
+      "sha256": "c330104290f5c535755f69f16579a409e8cc4b8b28e3ea9f1bb0b555f110ab64",
       "size": 5485
     },
     {
-      "path": "assets/OggParser-D0ms8BM4.js",
-      "sha256": "311235c3e27308b382e2862cbac2e401910b665217c2c417d0aa2e25160a5dad",
+      "path": "assets/OggParser-BwiBQiJ1.js",
+      "sha256": "9db7c0b64e95179bbe98f47089958357618bc1ad093eebb1fd782e35c5c78131",
       "size": 7788
     },
     {
-      "path": "assets/WavPackParser-BY1_oEJK.js",
-      "sha256": "4559c498baa4b2d4c38e67c475498c8a7539e1c8880323971e927bcbe6e7651e",
+      "path": "assets/WavPackParser-x41TwAMT.js",
+      "sha256": "90687387000e63d7f0b4ee494f1f4a6ef45412548795eea335653fc57ca0c997",
       "size": 3424
     },
     {
-      "path": "assets/WaveParser-wnDDHkTM.js",
-      "sha256": "e3e1e7621644306ae1c636dc104af5fe46809d34d0596cc2186cecce21692e4c",
+      "path": "assets/WaveParser-DMbZJAlt.js",
+      "sha256": "dc7942c9a6704ce14d4008f6d0adc85441bf2735e13817e808ba252ce4e61ab1",
       "size": 6545
     },
     {
-      "path": "assets/index-CEc9xttB.css",
-      "sha256": "62bc157e37b48ff8e22cfcef85c746abffd3d8eef5c9efaa293b42f9e1807491",
-      "size": 34559
+      "path": "assets/index-3JLZi_NX.js",
+      "sha256": "ef8df25f27e722e89032bf336260e3e92390b674854b304791d52aafc9db3f1b",
+      "size": 588939
     },
     {
-      "path": "assets/index-CwDT-gvP.js",
-      "sha256": "3fe48f06333c72e6172165f640fea201321d8d69316cbfb97e8d825d759fd0ac",
-      "size": 588939
+      "path": "assets/index-qKIfZEj0.css",
+      "sha256": "557d876ca99ce70e810cdee44d9c2d335f053ef0b17ce563851a920309bc1ba2",
+      "size": 34541
     },
     {
       "path": "assets/workbox-window.prod.es5-Bd17z0YL.js",
@@ -122,8 +122,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "2c76aa51b0df2748627f2345167354b3e892685124a38f64022bd520058a75e6",
-      "size": 1056
+      "sha256": "f728f482fa7df2806e616b2a22e3016dcb3a09ed14f888c3423a949c140d8eb8",
+      "size": 1077
     },
     {
       "path": "manifest.webmanifest",
@@ -212,7 +212,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "a8292318943eb6d8779b4dd09ba921d25500a787a1d13b6e39c6e46a83baf8e4",
+      "sha256": "cdf6a47f274c0a29d6c5ff32d012dfac7933dfbdaaabd5b9593c569c2cb537d2",
       "size": 5329
     },
     {
