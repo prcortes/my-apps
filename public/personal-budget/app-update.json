@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 46,
-  "versionName": "2.15.0",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-46.apk",
-  "sha256": "01dee843d7cf9d5ead77f721b0711d1cb86ac6040d3101c0bbf70544c65b97d3",
-  "size": 4293077,
-  "notes": "Keep your data on this phone instead of the sheet, password-locked automatic backups, cash and notes in quick add"
+  "versionCode": 47,
+  "versionName": "2.15.1",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-47.apk",
+  "sha256": "c79c4f310526183d20a099f6756d453c5533cea92d66bcfed7bef004ab19fa83",
+  "size": 4294365,
+  "notes": "All six home-screen widgets use their space better: more bills, debts and accounts fit, and nothing is cut off"
 }

@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.15.0",
-  "minNativeVersionCode": 46,
-  "publishedAt": "2026-12-24T20:32:52.200Z",
-  "notes": "Keep your data on this phone instead of the sheet, password-locked automatic backups, cash and notes in quick add",
+  "version": "2.15.1",
+  "minNativeVersionCode": 47,
+  "publishedAt": "2026-12-24T20:44:44.724Z",
+  "notes": "All six home-screen widgets use their space better: more bills, debts and accounts fit, and nothing is cut off",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -16,8 +16,8 @@
       "size": 24479
     },
     {
-      "path": "assets/index-Du1GalEz.js",
-      "sha256": "1675e13db9b6f608e8be4b774a0857489712ff9729fb66049dc5a1342551dd25",
+      "path": "assets/index-DgNhiO79.js",
+      "sha256": "8e8e73ae808f23937698bfa63e62f2932baff6192c13eacb691ea713dfaeec0e",
       "size": 463985
     },
     {
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "e5d9c8d7780dd3441df2b2b974f29b12907e6d136e04710cc77ccf58765e6a3f",
+      "sha256": "58f8a61ebb8e824b941207b03497a97924d8da5546ecc0cc0855c69726a8f716",
       "size": 679
     },
     {
