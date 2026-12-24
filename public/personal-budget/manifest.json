@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.14.9",
-  "minNativeVersionCode": 45,
-  "publishedAt": "2026-12-24T07:17:47.875Z",
-  "notes": "No more freeze on open or pull-down, the sync on open always runs, fairer weekly math",
+  "version": "2.15.0",
+  "minNativeVersionCode": 46,
+  "publishedAt": "2026-12-24T20:32:52.200Z",
+  "notes": "Keep your data on this phone instead of the sheet, password-locked automatic backups, cash and notes in quick add",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-BKl8JTKu.js",
-      "sha256": "a9b79426327efe65b418ffd9bf02aff1ce82a73a3c16d372b9c9268625e300df",
-      "size": 451508
-    },
-    {
       "path": "assets/index-C89ua0Cf.css",
       "sha256": "e7a373018f688166b79b47e3bdf92313d93ac7df433cc9a2eba29116e7d24988",
       "size": 24479
+    },
+    {
+      "path": "assets/index-Du1GalEz.js",
+      "sha256": "1675e13db9b6f608e8be4b774a0857489712ff9729fb66049dc5a1342551dd25",
+      "size": 463985
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "bd9dd576d38c52af21a237011467054b60578d3742aedb8f15696be326ef1775",
+      "sha256": "e5d9c8d7780dd3441df2b2b974f29b12907e6d136e04710cc77ccf58765e6a3f",
       "size": 679
     },
     {

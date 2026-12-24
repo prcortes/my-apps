@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 45,
-  "versionName": "2.14.9",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-45.apk",
-  "sha256": "ecbe9f38234490c8aec094cd5082163cc1bc48ba42595c5a1abb8fd8b2ebb657",
-  "size": 4288229,
-  "notes": "No more freeze on open or pull-down, the sync on open always runs, fairer weekly math"
+  "versionCode": 46,
+  "versionName": "2.15.0",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-46.apk",
+  "sha256": "01dee843d7cf9d5ead77f721b0711d1cb86ac6040d3101c0bbf70544c65b97d3",
+  "size": 4293077,
+  "notes": "Keep your data on this phone instead of the sheet, password-locked automatic backups, cash and notes in quick add"
 }
