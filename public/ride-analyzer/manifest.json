@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "0.1.39",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.39-test.apk",
-  "sha256": "4a1768e116b5e625273489d4019d7ec518b83016eb1a4fa799da583ce3d2581b",
-  "releaseNotes": "The old offer banner closes as soon as a different card is on screen. Blurred fares such as $ll.76 are read as $11.76. Airport drop-offs are shown. Pictures are saved only of offers.",
-  "publishedAt": "2026-12-24T01:31:25Z"
+  "versionCode": 41,
+  "versionName": "0.1.40",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.40-test.apk",
+  "sha256": "0f23b85178dffff1f1c41831f0ee5eb2b0e4df999a8a2ccd63d9ac024e56c917",
+  "releaseNotes": "The banner stays steady and changes offers in place. Uber cards are read with less work. Auto-Declined shows only when the card is clearly gone. The map and mileage share one GPS listener. Big debug days are sent as several zips under 9 MB.",
+  "publishedAt": "2026-12-24T05:01:43Z"
 }
