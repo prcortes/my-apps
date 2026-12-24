@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.15.1",
-  "minNativeVersionCode": 47,
-  "publishedAt": "2026-12-24T20:44:44.724Z",
-  "notes": "All six home-screen widgets use their space better: more bills, debts and accounts fit, and nothing is cut off",
+  "version": "2.15.2",
+  "minNativeVersionCode": 48,
+  "publishedAt": "2026-12-24T21:55:36.865Z",
+  "notes": "Widgets say Safe to spend today, and tell you when it counts on your usual pay",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
+      "path": "assets/index-BEDA2wEB.js",
+      "sha256": "adac2f84a3efebb6209976b49d5849f66ef44bcc46dd3cd7322777e17ffaccfd",
+      "size": 463985
+    },
+    {
       "path": "assets/index-C89ua0Cf.css",
       "sha256": "e7a373018f688166b79b47e3bdf92313d93ac7df433cc9a2eba29116e7d24988",
       "size": 24479
-    },
-    {
-      "path": "assets/index-DgNhiO79.js",
-      "sha256": "8e8e73ae808f23937698bfa63e62f2932baff6192c13eacb691ea713dfaeec0e",
-      "size": 463985
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "58f8a61ebb8e824b941207b03497a97924d8da5546ecc0cc0855c69726a8f716",
+      "sha256": "95046fe3d9fc321725f4032461fc6fc5d254d60d72cca73fc0cba059c4abceac",
       "size": 679
     },
     {

@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 47,
-  "versionName": "2.15.1",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-47.apk",
-  "sha256": "c79c4f310526183d20a099f6756d453c5533cea92d66bcfed7bef004ab19fa83",
-  "size": 4294365,
-  "notes": "All six home-screen widgets use their space better: more bills, debts and accounts fit, and nothing is cut off"
+  "versionCode": 48,
+  "versionName": "2.15.2",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-48.apk",
+  "sha256": "411b385ad414f88a3de71be1ea1a8617cde8f9390b7739f3a2ba39ba4dd6b196",
+  "size": 4294697,
+  "notes": "Widgets say Safe to spend today, and tell you when it counts on your usual pay"
 }
