@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.15.2",
-  "minNativeVersionCode": 48,
-  "publishedAt": "2026-12-24T21:55:36.865Z",
-  "notes": "Widgets say Safe to spend today, and tell you when it counts on your usual pay",
+  "version": "2.16.0",
+  "minNativeVersionCode": 49,
+  "publishedAt": "2026-12-24T22:37:26.606Z",
+  "notes": "Every number has one clear name, one spending estimate everywhere, and two new switches (off to start): Hold taxes and Use as usual pay",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-BEDA2wEB.js",
-      "sha256": "adac2f84a3efebb6209976b49d5849f66ef44bcc46dd3cd7322777e17ffaccfd",
-      "size": 463985
+      "path": "assets/index-C0av91GV.js",
+      "sha256": "3eed6b46622197ed2196c582efc82fa3138ac18450dc4cf20e111a31d5ebe3a2",
+      "size": 469695
     },
     {
-      "path": "assets/index-C89ua0Cf.css",
-      "sha256": "e7a373018f688166b79b47e3bdf92313d93ac7df433cc9a2eba29116e7d24988",
-      "size": 24479
+      "path": "assets/index-D7q13or3.css",
+      "sha256": "e426ba1141be80545384cd62c7058a9c0cdb8071a34512452f4cf7ad79937b7a",
+      "size": 24496
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "95046fe3d9fc321725f4032461fc6fc5d254d60d72cca73fc0cba059c4abceac",
+      "sha256": "79662015239a92d21da20b070fefd16a8a4e30e9d8364b9e2ac4e261ffc76118",
       "size": 679
     },
     {

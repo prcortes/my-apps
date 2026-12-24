@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 48,
-  "versionName": "2.15.2",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-48.apk",
-  "sha256": "411b385ad414f88a3de71be1ea1a8617cde8f9390b7739f3a2ba39ba4dd6b196",
-  "size": 4294697,
-  "notes": "Widgets say Safe to spend today, and tell you when it counts on your usual pay"
+  "versionCode": 49,
+  "versionName": "2.16.0",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-49.apk",
+  "sha256": "43bad5a27bf789b151588a6113a22c3258a6e9da0790dc7f99646aaf3fb9af0a",
+  "size": 4296769,
+  "notes": "Every number has one clear name, one spending estimate everywhere, and two new switches (off to start): Hold taxes and Use as usual pay"
 }
