@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.14.7",
-  "minNativeVersionCode": 43,
-  "publishedAt": "2026-12-23T21:49:47.393Z",
-  "notes": "Weekly recurring expense predictions and tappable safe-to-spend breakdown.",
+  "version": "2.14.9",
+  "minNativeVersionCode": 45,
+  "publishedAt": "2026-12-24T07:17:47.875Z",
+  "notes": "No more freeze on open or pull-down, the sync on open always runs, fairer weekly math",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,9 +11,9 @@
       "size": 13583
     },
     {
-      "path": "assets/index-C0soaCIi.js",
-      "sha256": "e72e622ab335932fa097daafe435cc2418a5be1efe54909d08f4d8f0079ea3e0",
-      "size": 449156
+      "path": "assets/index-BKl8JTKu.js",
+      "sha256": "a9b79426327efe65b418ffd9bf02aff1ce82a73a3c16d372b9c9268625e300df",
+      "size": 451508
     },
     {
       "path": "assets/index-C89ua0Cf.css",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "f35ac353c6fefbeeaac4e580be53cb001634b8b1fc65cf4be1c66e7b181bb75a",
+      "sha256": "bd9dd576d38c52af21a237011467054b60578d3742aedb8f15696be326ef1775",
       "size": 679
     },
     {

@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 43,
-  "versionName": "2.14.7",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-43.apk",
-  "sha256": "3bbd0611dca973a718c0daf37ee71434f29b31305211f8ef14e2953054bfb9de",
-  "size": 4326544,
-  "notes": "Weekly forecast includes recurring expenses on Home and Android widgets."
+  "versionCode": 45,
+  "versionName": "2.14.9",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-45.apk",
+  "sha256": "ecbe9f38234490c8aec094cd5082163cc1bc48ba42595c5a1abb8fd8b2ebb657",
+  "size": 4288229,
+  "notes": "No more freeze on open or pull-down, the sync on open always runs, fairer weekly math"
 }
