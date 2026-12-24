@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "0.1.38",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.38-test.apk",
-  "sha256": "9facf97d417935d650a61fbd1d03334e7aabe847ea2279bf4d8ba459521ceada",
-  "releaseNotes": "Lyft Add to queue offers now get a shorter banner, without the pickup and drop-off lines, so it covers less of your next turn. Other offers look the same.",
-  "publishedAt": "2026-12-23T10:16:26Z"
+  "versionCode": 40,
+  "versionName": "0.1.39",
+  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.39-test.apk",
+  "sha256": "4a1768e116b5e625273489d4019d7ec518b83016eb1a4fa799da583ce3d2581b",
+  "releaseNotes": "The old offer banner closes as soon as a different card is on screen. Blurred fares such as $ll.76 are read as $11.76. Airport drop-offs are shown. Pictures are saved only of offers.",
+  "publishedAt": "2026-12-24T01:31:25Z"
 }
