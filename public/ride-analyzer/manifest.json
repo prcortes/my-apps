@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "0.1.41",
-  "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.41-test.apk",
-  "sha256": "1c5ba407593faf68c68aa7a2a28f8d238089602236dd27569869b7c9e30de81c",
-  "releaseNotes": "Lyft queued SKIP offers decline even when Reject ride is marked not visible. Day earnings count completed trip pay, Lyft receipts, and Uber TODAY. Dec 23 drive fixes cover Uber SKIP, Lyft Reject ride, Stop and resume requests, and ignoring RideAnalyzer's own banner.",
-  "publishedAt": "2026-12-25T08:01:35Z"
+ "versionCode": 43,
+ "versionName": "0.1.42",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.42-test.apk",
+ "sha256": "2e835d4dd6144c7d5295e1bf54bcdd0b03cf56176aee0357ebaaa50c773d8ddb",
+ "releaseNotes": "Queued Lyft Add to queue offers during a trip use a compact left-side banner that stays off the next turn, Reject ride, and the queued card. Regular incoming offers keep the full banner. Queued on-trip Lyft SKIP offers still auto-decline Reject ride.",
+ "publishedAt": "2026-12-25T08:26:39Z"
 }
