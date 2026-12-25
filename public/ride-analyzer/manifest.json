@@ -1,8 +1,8 @@
 {
- "versionCode": 49,
- "versionName": "0.1.48",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.48-test.apk",
- "sha256": "adae3097522cc0293b3f66a0db522d294f38056b934a4ed94fbba24eb543116c",
- "releaseNotes": "The Uber SKIP mark is back to SKIP ▶ beside Uber's own X.",
- "publishedAt": "2026-12-25T11:06:07Z"
+ "versionCode": 50,
+ "versionName": "0.1.49",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.49-test.apk",
+ "sha256": "542c64544293a2e6a29a9d7766a6e6b329c01f6fc6dfc52cd2e66edc8c826b49",
+ "releaseNotes": "Lighter update checks, no reading with the screen off, safer go-offline taps, and Turn off anyway.",
+ "publishedAt": "2026-12-25T20:44:49Z"
 }
