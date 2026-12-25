@@ -1,8 +1,8 @@
 {
- "versionCode": 45,
- "versionName": "0.1.44",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.44-test.apk",
- "sha256": "df834fe0c2328f02a75826f0737e87694f1bdb8710f362772ddc78d6c60f093a",
- "releaseNotes": "Turning RideAnalyzer off also tries to take Uber and Lyft offline. RideAnalyzer stays on until they are confirmed offline, and a failed stop names the app and offers retry. The round Preferred App bubble stays visible when Show where to go is off. Tapping the round bubble shows Keep off for keep-in-front and a separate Turn off that turns RideAnalyzer off and tries to take Uber and Lyft offline.",
- "publishedAt": "2026-12-25T09:09:30Z"
+ "versionCode": 46,
+ "versionName": "0.1.45",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.45-test.apk",
+ "sha256": "48d50982e62cda8945a2439a48e10452c0beea2e34b0f6cf744565660efe92ef",
+ "releaseNotes": "Turn off from the bubble takes Lyft or Uber offline when that app is already on screen, without waiting for a notification. If the driver app is already offline, it does not keep trying. A stuck stop can be cancelled from Drive, and a leftover Stopping state is cleared when RideAnalyzer opens again.",
+ "publishedAt": "2026-12-25T09:21:27Z"
 }
