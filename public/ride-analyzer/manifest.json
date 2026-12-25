@@ -1,8 +1,8 @@
 {
- "versionCode": 43,
- "versionName": "0.1.42",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.42-test.apk",
- "sha256": "2e835d4dd6144c7d5295e1bf54bcdd0b03cf56176aee0357ebaaa50c773d8ddb",
- "releaseNotes": "Queued Lyft Add to queue offers during a trip use a compact left-side banner that stays off the next turn, Reject ride, and the queued card. Regular incoming offers keep the full banner. Queued on-trip Lyft SKIP offers still auto-decline Reject ride.",
- "publishedAt": "2026-12-25T08:26:39Z"
+ "versionCode": 44,
+ "versionName": "0.1.43",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.43-test.apk",
+ "sha256": "6c1b0ad2d5acf82e0183fa01ce0be13cb765ec8dbeecea34503397da87670da9",
+ "releaseNotes": "After this version is installed, RideAnalyzer watches for a newer published OTA on its own and posts a notification that names the new version. Tap the notification to open the update. It does not install until you choose to.",
+ "publishedAt": "2026-12-25T08:43:13Z"
 }
