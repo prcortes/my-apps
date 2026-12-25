@@ -1,8 +1,8 @@
 {
- "versionCode": 47,
- "versionName": "0.1.46",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.46-test.apk",
- "sha256": "1f7b0faa2f568ce358944afba4d2b3b52c310d389f34b739d0b372a507737e55",
- "releaseNotes": "Turn off no longer reopens the Keep in front menu or flickers, and the offline tap skips RideAnalyzer's own overlay so it can reach Lyft's Go offline button.",
- "publishedAt": "2026-12-25T09:33:46Z"
+ "versionCode": 48,
+ "versionName": "0.1.47",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.47-test.apk",
+ "sha256": "fa15647bd6d436df8c6cfc4a4c0b4b61fe295f3e27860e7229baea4db1bccd33",
+ "releaseNotes": "Turn off pulls Lyft's bottom sheet up when Go offline is hidden, then taps Go offline and checks that Lyft went offline. Going online taps the Go Online button itself instead of a rewards or challenge card.",
+ "publishedAt": "2026-12-25T09:57:50Z"
 }
