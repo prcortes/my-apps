@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 49,
-  "versionName": "2.16.0",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-49.apk",
-  "sha256": "43bad5a27bf789b151588a6113a22c3258a6e9da0790dc7f99646aaf3fb9af0a",
-  "size": 4296769,
-  "notes": "Every number has one clear name, one spending estimate everywhere, and two new switches (off to start): Hold taxes and Use as usual pay"
+  "versionCode": 51,
+  "versionName": "2.16.2",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-51.apk",
+  "sha256": "11fee4bdc60550809dfed18ce49e20d69f3ebf9470b71717673b0ffe68f4be50",
+  "size": 4298061,
+  "notes": "The Robinhood card shows your total and buying power. Hold taxes now counts in every forecast, and background sync keeps store refunds as money in"
 }

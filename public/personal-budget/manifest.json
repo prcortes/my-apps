@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.16.0",
-  "minNativeVersionCode": 49,
-  "publishedAt": "2026-12-24T22:37:26.606Z",
-  "notes": "Every number has one clear name, one spending estimate everywhere, and two new switches (off to start): Hold taxes and Use as usual pay",
+  "version": "2.16.2",
+  "minNativeVersionCode": 51,
+  "publishedAt": "2026-12-26T01:27:45.072Z",
+  "notes": "The Robinhood card shows your total and buying power. Hold taxes now counts in every forecast, and background sync keeps store refunds as money in",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-C0av91GV.js",
-      "sha256": "3eed6b46622197ed2196c582efc82fa3138ac18450dc4cf20e111a31d5ebe3a2",
-      "size": 469695
+      "path": "assets/index-Bpa0jnoq.css",
+      "sha256": "428083cb2923b938daa7ddd12caa78ca302b1aea3ead3200fad0ea100946b649",
+      "size": 24522
     },
     {
-      "path": "assets/index-D7q13or3.css",
-      "sha256": "e426ba1141be80545384cd62c7058a9c0cdb8071a34512452f4cf7ad79937b7a",
-      "size": 24496
+      "path": "assets/index-D3Vx7WHc.js",
+      "sha256": "ec917ad3694f9c710de76e2afe710207aea03218b47a5d19da2d5fa7bfa71cd4",
+      "size": 470689
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "79662015239a92d21da20b070fefd16a8a4e30e9d8364b9e2ac4e261ffc76118",
+      "sha256": "ca4bfd1742e2017a225252a58c6f5db1606dd586a05b117e6eb0d25c120a7299",
       "size": 679
     },
     {
