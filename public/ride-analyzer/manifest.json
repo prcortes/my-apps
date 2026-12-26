@@ -1,8 +1,8 @@
 {
- "versionCode": 52,
- "versionName": "0.1.51",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.51-test.apk",
- "sha256": "b4fce4e274b0665eeb9b842b83dff7b2f38197b81eaff2e6e12eebb6f248d7b7",
- "releaseNotes": "The trip banner can be moved and stays off Lyft's directions, and turning on takes Lyft online too.",
- "publishedAt": "2026-12-26T05:07:20Z"
+ "versionCode": 53,
+ "versionName": "0.1.52",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.52-test.apk",
+ "sha256": "73c7b4c82e10df24eff683e5751fa14de3d33608d8060b7189ce60f3631fab83",
+ "releaseNotes": "Turning off from Drive brings Lyft forward, pulls up the bottom banner, and takes Lyft offline. A stop that cannot finish no longer stays stuck.",
+ "publishedAt": "2026-12-26T08:36:44Z"
 }
