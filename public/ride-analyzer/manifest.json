@@ -1,8 +1,8 @@
 {
- "versionCode": 56,
- "versionName": "0.1.55",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.55-test.apk",
- "sha256": "8d8ac231a80d122d28e012b83f168e2db5b7a6c034deb9952637ce0d73d2a711",
- "releaseNotes": "Turning off takes online Uber and Lyft apps offline and pulls Uber's bottom banner up when Go offline is hidden. Just-online offer banners are 20% smaller. Uber on-trip banners match the compact Lyft banner and stay off reject.",
- "publishedAt": "2026-12-26T10:33:47Z"
+ "versionCode": 57,
+ "versionName": "0.1.56",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.56-test.apk",
+ "sha256": "7632b907298853bf4898e40cb8e913a9bf00d21e85559b7f0af814a9edfaf86b",
+ "releaseNotes": "After Uber's bottom banner is pulled up, turning RideAnalyzer off taps GO OFFLINE. Turning off still takes only the online Uber and Lyft apps offline.",
+ "publishedAt": "2026-12-26T10:57:04Z"
 }
