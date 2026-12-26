@@ -1,8 +1,8 @@
 {
- "versionCode": 53,
- "versionName": "0.1.52",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.52-test.apk",
- "sha256": "73c7b4c82e10df24eff683e5751fa14de3d33608d8060b7189ce60f3631fab83",
- "releaseNotes": "Turning off from Drive brings Lyft forward, pulls up the bottom banner, and takes Lyft offline. A stop that cannot finish no longer stays stuck.",
- "publishedAt": "2026-12-26T08:36:44Z"
+ "versionCode": 54,
+ "versionName": "0.1.53",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.53-test.apk",
+ "sha256": "cd6c8ec0c4521c3464f82071286a64f894a8556243daf55814d6fc4fb4935c65",
+ "releaseNotes": "Completed trips are counted automatically. Pay is filled when a receipt is read.",
+ "publishedAt": "2026-12-26T09:10:42Z"
 }
