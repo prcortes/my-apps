@@ -1,8 +1,8 @@
 {
- "versionCode": 55,
- "versionName": "0.1.54",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.54-test.apk",
- "sha256": "20868a027438635e63543cd7c0fcd9c3199ee246b349b21afaffda84bfd92a19",
- "releaseNotes": "Heat maps and best areas rank completed trips. A finished trip counts even if the receipt was never read. Offers stay a second layer.",
- "publishedAt": "2026-12-26T09:39:41Z"
+ "versionCode": 56,
+ "versionName": "0.1.55",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.55-test.apk",
+ "sha256": "8d8ac231a80d122d28e012b83f168e2db5b7a6c034deb9952637ce0d73d2a711",
+ "releaseNotes": "Turning off takes online Uber and Lyft apps offline and pulls Uber's bottom banner up when Go offline is hidden. Just-online offer banners are 20% smaller. Uber on-trip banners match the compact Lyft banner and stay off reject.",
+ "publishedAt": "2026-12-26T10:33:47Z"
 }
