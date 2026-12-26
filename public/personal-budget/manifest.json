@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.16.2",
-  "minNativeVersionCode": 51,
-  "publishedAt": "2026-12-26T01:27:45.072Z",
-  "notes": "The Robinhood card shows your total and buying power. Hold taxes now counts in every forecast, and background sync keeps store refunds as money in",
+  "version": "2.17.0",
+  "minNativeVersionCode": 52,
+  "publishedAt": "2026-12-26T08:24:06.930Z",
+  "notes": "Smarter Bills due by Sunday banner: fold it, tap a bill to mark it paid, move its date or edit it, see payments found, and how many extra driving days close a gap. A paid bill frees its money as soon as the bank shows the charge",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-Bpa0jnoq.css",
-      "sha256": "428083cb2923b938daa7ddd12caa78ca302b1aea3ead3200fad0ea100946b649",
-      "size": 24522
+      "path": "assets/index-CxYbQ8Vt.js",
+      "sha256": "fa2c2540bcf5b075f64982c8b9a752699e50d3fe17db1e2965268dad7003a757",
+      "size": 478881
     },
     {
-      "path": "assets/index-D3Vx7WHc.js",
-      "sha256": "ec917ad3694f9c710de76e2afe710207aea03218b47a5d19da2d5fa7bfa71cd4",
-      "size": 470689
+      "path": "assets/index-DiAMzkf4.css",
+      "sha256": "f6b5dace231bc5ff6ea698799efc2e8557b345d1a46e3372bef528e1a33fb559",
+      "size": 25183
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "ca4bfd1742e2017a225252a58c6f5db1606dd586a05b117e6eb0d25c120a7299",
+      "sha256": "f65d218b11725115225093eb1aa94b239c9ab83bfe1578cc24e378cb9e8e357b",
       "size": 679
     },
     {
