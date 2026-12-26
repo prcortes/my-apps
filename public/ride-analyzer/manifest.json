@@ -1,8 +1,8 @@
 {
- "versionCode": 51,
- "versionName": "0.1.50",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.50-test.apk",
- "sha256": "d571e2b5a10fbed41f423a6c042f51979be057ffb181f3786fbb5c74c098dff8",
- "releaseNotes": "Lyft offers your rules reject are declined, the banner says why one isn't, and the bubble stays on screen.",
- "publishedAt": "2026-12-26T04:33:38Z"
+ "versionCode": 52,
+ "versionName": "0.1.51",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.51-test.apk",
+ "sha256": "b4fce4e274b0665eeb9b842b83dff7b2f38197b81eaff2e6e12eebb6f248d7b7",
+ "releaseNotes": "The trip banner can be moved and stays off Lyft's directions, and turning on takes Lyft online too.",
+ "publishedAt": "2026-12-26T05:07:20Z"
 }
