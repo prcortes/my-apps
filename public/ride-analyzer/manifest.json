@@ -1,8 +1,8 @@
 {
- "versionCode": 54,
- "versionName": "0.1.53",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.53-test.apk",
- "sha256": "cd6c8ec0c4521c3464f82071286a64f894a8556243daf55814d6fc4fb4935c65",
- "releaseNotes": "Completed trips are counted automatically. Pay is filled when a receipt is read.",
- "publishedAt": "2026-12-26T09:10:42Z"
+ "versionCode": 55,
+ "versionName": "0.1.54",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.54-test.apk",
+ "sha256": "20868a027438635e63543cd7c0fcd9c3199ee246b349b21afaffda84bfd92a19",
+ "releaseNotes": "Heat maps and best areas rank completed trips. A finished trip counts even if the receipt was never read. Offers stay a second layer.",
+ "publishedAt": "2026-12-26T09:39:41Z"
 }
