@@ -1,8 +1,8 @@
 {
- "versionCode": 58,
- "versionName": "0.1.57",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.57-test.apk",
- "sha256": "82f0f90042a2f7d3183499f0c6589b4e9f7a9e9296822c5412c562d9976c4403",
- "releaseNotes": "A newer RideAnalyzer update now shows a large pop-up on the screen in front, with Open update and Not now.",
- "publishedAt": "2026-12-27T00:42:37Z"
+ "versionCode": 59,
+ "versionName": "0.1.58",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.58-test.apk",
+ "sha256": "170e16b0f7ac09e4b54fd8f8d86c345138fd08d49a4e9f928c4ced1b086ad528",
+ "releaseNotes": "The offer banner no longer shows the Regular label. A TAKE close to the hot bars can become HOT TAKE when the drop-off is busy or trips from that area usually pay well.",
+ "publishedAt": "2026-12-27T01:12:52Z"
 }
