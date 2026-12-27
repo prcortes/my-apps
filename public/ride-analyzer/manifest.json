@@ -1,8 +1,8 @@
 {
- "versionCode": 59,
- "versionName": "0.1.58",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.58-test.apk",
- "sha256": "170e16b0f7ac09e4b54fd8f8d86c345138fd08d49a4e9f928c4ced1b086ad528",
- "releaseNotes": "The offer banner no longer shows the Regular label. A TAKE close to the hot bars can become HOT TAKE when the drop-off is busy or trips from that area usually pay well.",
- "publishedAt": "2026-12-27T01:12:52Z"
+ "versionCode": 60,
+ "versionName": "0.1.59",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.59-test.apk",
+ "sha256": "e4a5f583189f66fe1da6e298b2bd4bc74633f03195432651c53c05ef192334dc",
+ "releaseNotes": "The offer banner now shows for Uber offers because Uber screenshots are read correctly.",
+ "publishedAt": "2026-12-27T03:06:19Z"
 }
