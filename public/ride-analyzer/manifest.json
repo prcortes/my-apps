@@ -1,8 +1,8 @@
 {
- "versionCode": 57,
- "versionName": "0.1.56",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.56-test.apk",
- "sha256": "7632b907298853bf4898e40cb8e913a9bf00d21e85559b7f0af814a9edfaf86b",
- "releaseNotes": "After Uber's bottom banner is pulled up, turning RideAnalyzer off taps GO OFFLINE. Turning off still takes only the online Uber and Lyft apps offline.",
- "publishedAt": "2026-12-26T10:57:04Z"
+ "versionCode": 58,
+ "versionName": "0.1.57",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.57-test.apk",
+ "sha256": "82f0f90042a2f7d3183499f0c6589b4e9f7a9e9296822c5412c562d9976c4403",
+ "releaseNotes": "A newer RideAnalyzer update now shows a large pop-up on the screen in front, with Open update and Not now.",
+ "publishedAt": "2026-12-27T00:42:37Z"
 }
