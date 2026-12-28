@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.17.0",
-  "minNativeVersionCode": 52,
-  "publishedAt": "2026-12-26T08:24:06.930Z",
-  "notes": "Smarter Bills due by Sunday banner: fold it, tap a bill to mark it paid, move its date or edit it, see payments found, and how many extra driving days close a gap. A paid bill frees its money as soon as the bank shows the charge",
+  "version": "2.18.0",
+  "minNativeVersionCode": 53,
+  "publishedAt": "2026-12-28T01:48:56.234Z",
+  "notes": "Part payments on bills: type what you paid and the bill shows what's left, attach any charge to a bill, or tap Part of this bill on a smaller charge. Each bill can be tracked Automatic or Manual; your bills stay Automatic. Money-transfer charges no longer match a bill by themselves",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-CxYbQ8Vt.js",
-      "sha256": "fa2c2540bcf5b075f64982c8b9a752699e50d3fe17db1e2965268dad7003a757",
-      "size": 478881
+      "path": "assets/index-B9K_t1Rx.css",
+      "sha256": "994bf27dc1aa0cbcdf7e3179e33617699fa066c51d7d9dc55a32e9d206871b53",
+      "size": 25210
     },
     {
-      "path": "assets/index-DiAMzkf4.css",
-      "sha256": "f6b5dace231bc5ff6ea698799efc2e8557b345d1a46e3372bef528e1a33fb559",
-      "size": 25183
+      "path": "assets/index-CyTmS_mb.js",
+      "sha256": "690de8213bb29510fd6c9420a1877f78f553f05925918fed602240a982225e71",
+      "size": 488184
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "f65d218b11725115225093eb1aa94b239c9ab83bfe1578cc24e378cb9e8e357b",
+      "sha256": "5b56f2c5a63e2f1287e5adeed2375aac73dca8c4806c7f57efdece0c79ae09a9",
       "size": 679
     },
     {

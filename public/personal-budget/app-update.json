@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 52,
-  "versionName": "2.17.0",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-52.apk",
-  "sha256": "902e3c56a10c869369affd2025bb98c3919ff4362d00890f0290c24af5812705",
-  "size": 4301365,
-  "notes": "Smarter Bills due by Sunday banner: fold it, tap a bill to mark it paid, move its date or edit it, see payments found, and how many extra driving days close a gap. A paid bill frees its money as soon as the bank shows the charge"
+  "versionCode": 53,
+  "versionName": "2.18.0",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-53.apk",
+  "sha256": "24d9a191cec007687e32ff226e154939a1b8b89ad5acebe40a22aedbeccd161e",
+  "size": 4307721,
+  "notes": "Part payments on bills: type what you paid and the bill shows what's left, attach any charge to a bill, or tap Part of this bill on a smaller charge. Each bill can be tracked Automatic or Manual; your bills stay Automatic. Money-transfer charges no longer match a bill by themselves"
 }
