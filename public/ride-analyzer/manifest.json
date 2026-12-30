@@ -1,8 +1,8 @@
 {
- "versionCode": 65,
- "versionName": "0.1.64",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.64-test.apk",
- "sha256": "b3bab2b7accf1fb88ae3ac5224c5c6f5741bd4a8efedd91ed7dd82509fbbe85e",
- "releaseNotes": "When a trip starts, the other app is opened, taken offline, and your trip comes back by itself. When the trip ends, the other app goes back online and Ride Analyzer opens. Both are on by default in Rules, More rules.",
- "publishedAt": "2026-12-30T13:15:27Z"
+ "versionCode": 66,
+ "versionName": "0.1.65",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.65-test.apk",
+ "sha256": "1ff8fe043edbfcb8ebe0f5ffdcc917f5b2e23c342e6c2d3a330cd45e0898e422",
+ "releaseNotes": "After a trip, the other app now comes back online more reliably: Ride Analyzer checks the end of the trip by itself after about 4 seconds, and opens the other app when it isn't sure it is online. Pause and bring back are both turned on once with this update; you can turn them off in Rules, More rules.",
+ "publishedAt": "2026-12-30T13:54:36Z"
 }
