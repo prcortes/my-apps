@@ -1,8 +1,8 @@
 {
- "versionCode": 60,
- "versionName": "0.1.59",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.59-test.apk",
- "sha256": "e4a5f583189f66fe1da6e298b2bd4bc74633f03195432651c53c05ef192334dc",
- "releaseNotes": "The offer banner now shows for Uber offers because Uber screenshots are read correctly.",
- "publishedAt": "2026-12-27T03:06:19Z"
+ "versionCode": 61,
+ "versionName": "0.1.60",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.60-test.apk",
+ "sha256": "5968599eb3cb2829b2127b4b42383a5ad5231d539335e1ca6d0228e409b79464",
+ "releaseNotes": "The offer banner sits in the free space above the card, clear of the decline button, and keeps every detail and the flame during rides.",
+ "publishedAt": "2026-12-30T01:55:20Z"
 }
