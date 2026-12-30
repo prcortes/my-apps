@@ -1,8 +1,8 @@
 {
- "versionCode": 61,
- "versionName": "0.1.60",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.60-test.apk",
- "sha256": "5968599eb3cb2829b2127b4b42383a5ad5231d539335e1ca6d0228e409b79464",
- "releaseNotes": "The offer banner sits in the free space above the card, clear of the decline button, and keeps every detail and the flame during rides.",
- "publishedAt": "2026-12-30T01:55:20Z"
+ "versionCode": 62,
+ "versionName": "0.1.61",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.61-test.apk",
+ "sha256": "8b319ab0527bbae33a422342c0b0ccee635ec2b6bed0a3784ce9543ef7dfbfb9",
+ "releaseNotes": "Turning Ride Analyzer off is faster: the app on screen goes offline first, the other opens by itself, and you end back in Ride Analyzer.",
+ "publishedAt": "2026-12-30T03:36:23Z"
 }
