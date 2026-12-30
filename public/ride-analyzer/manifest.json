@@ -1,8 +1,8 @@
 {
- "versionCode": 66,
- "versionName": "0.1.65",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.65-test.apk",
- "sha256": "1ff8fe043edbfcb8ebe0f5ffdcc917f5b2e23c342e6c2d3a330cd45e0898e422",
- "releaseNotes": "After a trip, the other app now comes back online more reliably: Ride Analyzer checks the end of the trip by itself after about 4 seconds, and opens the other app when it isn't sure it is online. Pause and bring back are both turned on once with this update; you can turn them off in Rules, More rules.",
- "publishedAt": "2026-12-30T13:54:36Z"
+ "versionCode": 67,
+ "versionName": "0.1.66",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.66-test.apk",
+ "sha256": "02b15459216deb6b8809b32c1f4be6712a78cb2796158e0da98cb0ffd065ee60",
+ "releaseNotes": "After a trip, the other app comes back online faster. Then the app you chose under Keep one app in front opens again; with that off, Ride Analyzer opens. The debug file now shows how long each step took.",
+ "publishedAt": "2026-12-30T14:46:12Z"
 }
