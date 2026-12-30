@@ -1,8 +1,8 @@
 {
- "versionCode": 63,
- "versionName": "0.1.62",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.62-test.apk",
- "sha256": "63c716ca60a270c4484e15573404d415ef3eab2e13b7d6df522e56cb25001ab8",
- "releaseNotes": "The offer banner is slimmer and keeps every detail. It sits right above the card and never covers Lyft's decline ✕.",
- "publishedAt": "2026-12-30T11:56:52Z"
+ "versionCode": 64,
+ "versionName": "0.1.63",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.63-test.apk",
+ "sha256": "13a6937a62d20284b40902be89278ff49af9b49dbf9e19ad10949ad05e6db6f3",
+ "releaseNotes": "Tap Update once: the download starts right there with its progress and Cancel, then Android asks you to install. No more trip to the Updates menu.",
+ "publishedAt": "2026-12-30T12:29:36Z"
 }
