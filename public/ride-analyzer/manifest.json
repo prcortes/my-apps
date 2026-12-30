@@ -1,8 +1,8 @@
 {
- "versionCode": 64,
- "versionName": "0.1.63",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.63-test.apk",
- "sha256": "13a6937a62d20284b40902be89278ff49af9b49dbf9e19ad10949ad05e6db6f3",
- "releaseNotes": "Tap Update once: the download starts right there with its progress and Cancel, then Android asks you to install. No more trip to the Updates menu.",
- "publishedAt": "2026-12-30T12:29:36Z"
+ "versionCode": 65,
+ "versionName": "0.1.64",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.64-test.apk",
+ "sha256": "b3bab2b7accf1fb88ae3ac5224c5c6f5741bd4a8efedd91ed7dd82509fbbe85e",
+ "releaseNotes": "When a trip starts, the other app is opened, taken offline, and your trip comes back by itself. When the trip ends, the other app goes back online and Ride Analyzer opens. Both are on by default in Rules, More rules.",
+ "publishedAt": "2026-12-30T13:15:27Z"
 }
