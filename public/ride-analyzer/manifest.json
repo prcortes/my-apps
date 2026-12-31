@@ -1,8 +1,8 @@
 {
- "versionCode": 70,
- "versionName": "0.1.69",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.69-test.apk",
- "sha256": "504694a9657c4141100fc2f98546cc532911fd19cbad0a1317d6f5f19ae7521c",
- "releaseNotes": "Switching back to the app you keep in front now waits until an offer is gone, so it no longer gets in the way of the offer banner. When an offer goes, its banner, the SKIP tag and any \"Back to\" message go together. The SKIP tag shows only beside an X that was really found, and moves with it.",
- "publishedAt": "2026-12-31T02:03:11Z"
+ "versionCode": 71,
+ "versionName": "0.1.70",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.70-test.apk",
+ "sha256": "c3bed25128773b7336929540ed463cf542f5d8bc6da5e04ed6132cdfd3c163a5",
+ "releaseNotes": "Turning RideAnalyzer off now presses Go offline after the bottom panel is pulled up. Offer banners show sooner when a request comes in, and hide promptly when the request is gone.",
+ "publishedAt": "2026-12-31T03:04:51Z"
 }
