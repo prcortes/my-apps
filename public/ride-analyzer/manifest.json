@@ -1,8 +1,8 @@
 {
- "versionCode": 68,
- "versionName": "0.1.67",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.67-test.apk",
- "sha256": "3ffdd686f547aed148e218399c768c351e52f2e4ef2c7d77f7edaca7a0c86f88",
- "releaseNotes": "If an offer comes in while Ride Analyzer is taking an app offline, it now waits until the offer closes and then carries on by itself. If you accept the offer, that app stays online. It stops waiting after 2 minutes of offers.",
- "publishedAt": "2026-12-30T21:14:37Z"
+ "versionCode": 69,
+ "versionName": "0.1.68",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.68-test.apk",
+ "sha256": "0018c3dccaec47789537fe4299f3301296435a2158ee3103976953e82ca3b3b8",
+ "releaseNotes": "The offer banner is bigger, with large pay per hour and fare. Ride Analyzer now presses Uber's Go offline after it pulls up the sheet. The app you chose under Keep one app in front is on screen after going online, and it comes back by itself after an offer in the other app.",
+ "publishedAt": "2026-12-31T00:55:06Z"
 }
