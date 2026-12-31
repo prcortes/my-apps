@@ -1,8 +1,8 @@
 {
- "versionCode": 69,
- "versionName": "0.1.68",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.68-test.apk",
- "sha256": "0018c3dccaec47789537fe4299f3301296435a2158ee3103976953e82ca3b3b8",
- "releaseNotes": "The offer banner is bigger, with large pay per hour and fare. Ride Analyzer now presses Uber's Go offline after it pulls up the sheet. The app you chose under Keep one app in front is on screen after going online, and it comes back by itself after an offer in the other app.",
- "publishedAt": "2026-12-31T00:55:06Z"
+ "versionCode": 70,
+ "versionName": "0.1.69",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.69-test.apk",
+ "sha256": "504694a9657c4141100fc2f98546cc532911fd19cbad0a1317d6f5f19ae7521c",
+ "releaseNotes": "Switching back to the app you keep in front now waits until an offer is gone, so it no longer gets in the way of the offer banner. When an offer goes, its banner, the SKIP tag and any \"Back to\" message go together. The SKIP tag shows only beside an X that was really found, and moves with it.",
+ "publishedAt": "2026-12-31T02:03:11Z"
 }
