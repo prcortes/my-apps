@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.18.0",
-  "minNativeVersionCode": 53,
-  "publishedAt": "2026-12-28T01:48:56.234Z",
-  "notes": "Part payments on bills: type what you paid and the bill shows what's left, attach any charge to a bill, or tap Part of this bill on a smaller charge. Each bill can be tracked Automatic or Manual; your bills stay Automatic. Money-transfer charges no longer match a bill by themselves",
+  "version": "2.19.0",
+  "minNativeVersionCode": 54,
+  "publishedAt": "2027-01-01T09:49:54.179Z",
+  "notes": "Background two-way Google Sheet sync (bills, part payments, debts, settings, balances), Sync now + pull-to-refresh, Uber Pro Card in Cash on hand. One-time step: add your Google Sheets sign-in in Bills > Sync settings.",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-B9K_t1Rx.css",
-      "sha256": "994bf27dc1aa0cbcdf7e3179e33617699fa066c51d7d9dc55a32e9d206871b53",
-      "size": 25210
+      "path": "assets/index-By0f3DYm.css",
+      "sha256": "939c30943dceaf436314922282ef5371999ced0fbee0cc8bd17a5a0090f91d7b",
+      "size": 24667
     },
     {
-      "path": "assets/index-CyTmS_mb.js",
-      "sha256": "690de8213bb29510fd6c9420a1877f78f553f05925918fed602240a982225e71",
-      "size": 488184
+      "path": "assets/index-Cqclpl4e.js",
+      "sha256": "d995330de43b852c8fe924cc5cba0f485b53c82f9701d74655f3d7e736b53c4e",
+      "size": 494304
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "5b56f2c5a63e2f1287e5adeed2375aac73dca8c4806c7f57efdece0c79ae09a9",
+      "sha256": "a4911e9d2870364be47f17a819eae67a126e8755b0a4ab1c2a1ffc5533bc0617",
       "size": 679
     },
     {

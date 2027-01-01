@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 53,
-  "versionName": "2.18.0",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-53.apk",
-  "sha256": "24d9a191cec007687e32ff226e154939a1b8b89ad5acebe40a22aedbeccd161e",
-  "size": 4307721,
-  "notes": "Part payments on bills: type what you paid and the bill shows what's left, attach any charge to a bill, or tap Part of this bill on a smaller charge. Each bill can be tracked Automatic or Manual; your bills stay Automatic. Money-transfer charges no longer match a bill by themselves"
+  "versionCode": 54,
+  "versionName": "2.19.0",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-54.apk",
+  "sha256": "c134e136026bb17d2ea8af9323ff1113839c8d748bd90391b24eb91188d876e8",
+  "size": 4316421,
+  "notes": "Background two-way Google Sheet sync (bills, part payments, debts, settings, balances), Sync now + pull-to-refresh, Uber Pro Card in Cash on hand. One-time step: add your Google Sheets sign-in in Bills > Sync settings."
 }
