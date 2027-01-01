@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 58,
-  "versionName": "2.19.8",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-58.apk",
-  "sha256": "cde34eba659a7b09ca4ca3f94511c3deb15ffee1adbf1dfb68cdbf3adb2905ae",
-  "size": 4332765,
-  "notes": "This app includes the screen fix for bills whose match words were saved as text. Installing it keeps the budget data on the phone."
+  "versionCode": 59,
+  "versionName": "2.19.9",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-59.apk",
+  "sha256": "820d2067aa3c4647980b7c2c241b2c93026c7017e69ff59777f4ac50c659839c",
+  "size": 4335829,
+  "notes": "This app includes the screen fix for saved amounts that were stored as text. Installing it keeps the budget data on the phone."
 }
