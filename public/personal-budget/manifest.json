@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.19.0",
+  "version": "2.19.1",
   "minNativeVersionCode": 54,
-  "publishedAt": "2027-01-01T09:49:54.179Z",
-  "notes": "Background two-way Google Sheet sync (bills, part payments, debts, settings, balances), Sync now + pull-to-refresh, Uber Pro Card in Cash on hand. One-time step: add your Google Sheets sign-in in Bills > Sync settings.",
+  "publishedAt": "2027-01-01T10:05:55.924Z",
+  "notes": "Home matches 2.18.0. Cash on hand and Safe to spend use the 2.18.0 totals: Ally Savings and Robinhood stay out unless selected in Settings. Uber Pro Card ··4012 counts as checking. Sync now is in Bills > Sync settings.",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-By0f3DYm.css",
-      "sha256": "939c30943dceaf436314922282ef5371999ced0fbee0cc8bd17a5a0090f91d7b",
-      "size": 24667
+      "path": "assets/index-BP8ElMju.css",
+      "sha256": "4d21851fa9220e5562ab87a1654f2ae5037c76d30cd46e072bb21dd8567e8f79",
+      "size": 25213
     },
     {
-      "path": "assets/index-Cqclpl4e.js",
-      "sha256": "d995330de43b852c8fe924cc5cba0f485b53c82f9701d74655f3d7e736b53c4e",
-      "size": 494304
+      "path": "assets/index-Bhl65Ic9.js",
+      "sha256": "1a8284b34c96ce994d02a87c9de8f16c3c3b596869583988f37db69748153867",
+      "size": 504541
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "a4911e9d2870364be47f17a819eae67a126e8755b0a4ab1c2a1ffc5533bc0617",
+      "sha256": "1850d3845651141ec4d8489ef5df102bd341c7436495fac6774cba0724ea6334",
       "size": 679
     },
     {
