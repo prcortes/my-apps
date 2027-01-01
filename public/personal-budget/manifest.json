@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.19.9",
-  "minNativeVersionCode": 58,
-  "publishedAt": "2027-01-01T13:33:12.238Z",
-  "notes": "Saved amounts and other fields are read safely, even when they were stored as text.",
+  "version": "2.19.10",
+  "minNativeVersionCode": 59,
+  "publishedAt": "2027-01-01T20:26:39.002Z",
+  "notes": "Keep paid bill marks and restore December confirmations",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -16,9 +16,9 @@
       "size": 25237
     },
     {
-      "path": "assets/index-VsLleMxd.js",
-      "sha256": "504a8671d4aa071e0ce0dd71f10dae379d27682e245e7c2bbc669c0f7951a392",
-      "size": 520596
+      "path": "assets/index-Lv1dm9wb.js",
+      "sha256": "2858dbcb2c04f940d6f5274bf0fa20c409f74fe355a8ce5696de1cfcffe77530",
+      "size": 523323
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "613ef28c3e8be424aec6bc7687a087fe596fe01d0b0f08e0feb56c7e8cd954ae",
+      "sha256": "fa64ecf5a2fb5a8869ffa5d8bccf5d0ad5138521cfe22116b424f50f54fb3147",
       "size": 679
     },
     {
