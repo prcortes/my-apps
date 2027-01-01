@@ -1,8 +1,8 @@
 {
- "versionCode": 71,
- "versionName": "0.1.70",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.70-test.apk",
- "sha256": "c3bed25128773b7336929540ed463cf542f5d8bc6da5e04ed6132cdfd3c163a5",
- "releaseNotes": "Turning RideAnalyzer off now presses Go offline after the bottom panel is pulled up. Offer banners show sooner when a request comes in, and hide promptly when the request is gone.",
- "publishedAt": "2026-12-31T03:04:51Z"
+ "versionCode": 72,
+ "versionName": "0.1.71",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.71-test.apk",
+ "sha256": "41da6d0b6a92b3956e0d907fe126a165a2db2027064eeca3439d8142e5856c4a",
+ "releaseNotes": "Rules has a Max total trip time filter. It is off until you turn it on. When it is on, an Uber or Lyft offer whose pickup minutes plus trip minutes is over your limit is SKIP, even if the pay is good. A trip exactly at the limit is allowed. If pickup or trip minutes were not read, this filter is left out.",
+ "publishedAt": "2027-01-01T02:15:31Z"
 }
