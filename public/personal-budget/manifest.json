@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.19.12",
+  "version": "2.19.13",
   "minNativeVersionCode": 59,
-  "publishedAt": "2027-01-01T21:03:59.835Z",
-  "notes": "Merge Drive Sally into one weekly car rental",
+  "publishedAt": "2027-01-01T21:48:58.240Z",
+  "notes": "One Settings screen for every setting",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-1xH6wZYn.css",
-      "sha256": "34bd46c0d72b5821610971ec4a1cfcf5cae5538c90d08b407422930e416228d0",
-      "size": 25237
+      "path": "assets/index-BSnS8yce.css",
+      "sha256": "412d1dcbbfd9220a777eb90932e50619688a29243365880bc5db69d24f675f60",
+      "size": 25254
     },
     {
-      "path": "assets/index-fZxbaXWU.js",
-      "sha256": "9163db49b7cc4c34cad4e00bf19fabc58461e6aacdfe029822cbe5a2c76b75b2",
-      "size": 528298
+      "path": "assets/index-DdOxlvvb.js",
+      "sha256": "8e587e6728af5044e5a5ca727ad8dad5d3b20349e7a474d256d59fbd35b6d5af",
+      "size": 531766
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "cb24949d1e003a3134332c973cf4516e78ff9d2a64e97afc4baf9926bb648816",
+      "sha256": "d3e930e8f2f784a543220d1481b79c0307f2956827e403e8b70dc5f3fc042043",
       "size": 679
     },
     {
