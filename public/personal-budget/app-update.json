@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 57,
-  "versionName": "2.19.7",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-57.apk",
-  "sha256": "f71c4039b9993247eb3f771ec310c664ddd55cef62714969bb6fa681c413a12e",
-  "size": 4330889,
-  "notes": "Installing this app drops a downloaded screen update that failed to open, then starts from the screen inside the app. Budget data stays on the phone."
+  "versionCode": 58,
+  "versionName": "2.19.8",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-58.apk",
+  "sha256": "cde34eba659a7b09ca4ca3f94511c3deb15ffee1adbf1dfb68cdbf3adb2905ae",
+  "size": 4332765,
+  "notes": "This app includes the screen fix for bills whose match words were saved as text. Installing it keeps the budget data on the phone."
 }
