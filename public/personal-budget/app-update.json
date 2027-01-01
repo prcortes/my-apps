@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 54,
-  "versionName": "2.19.0",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-54.apk",
-  "sha256": "c134e136026bb17d2ea8af9323ff1113839c8d748bd90391b24eb91188d876e8",
-  "size": 4316421,
-  "notes": "Background two-way Google Sheet sync (bills, part payments, debts, settings, balances), Sync now + pull-to-refresh, Uber Pro Card in Cash on hand. One-time step: add your Google Sheets sign-in in Bills > Sync settings."
+  "versionCode": 55,
+  "versionName": "2.19.3",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-55.apk",
+  "sha256": "b1ffc5a3055bd076a51b6a817e32336111f997ee0f430cadfb82818f86addac0",
+  "size": 4323113,
+  "notes": "Sheet sync writes the phone's bank balances. Install this app, then the web bundle follows."
 }
