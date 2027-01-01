@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "versionCode": 55,
-  "versionName": "2.19.3",
-  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-55.apk",
-  "sha256": "b1ffc5a3055bd076a51b6a817e32336111f997ee0f430cadfb82818f86addac0",
-  "size": 4323113,
-  "notes": "Sheet sync writes the phone's bank balances. Install this app, then the web bundle follows."
+  "versionCode": 56,
+  "versionName": "2.19.4",
+  "url": "https://prcortes.github.io/my-apps/personal-budget/personal-budget-56.apk",
+  "sha256": "86db7459b27824f34c9c29523b2156116b3c8985a11cfbc62e9bbba67ba436a1",
+  "size": 4327821,
+  "notes": "Hourly sheet sync uses the relay, not a pasted Google token."
 }

@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.19.3",
-  "minNativeVersionCode": 55,
-  "publishedAt": "2027-01-01T10:32:41.969Z",
-  "notes": "Sheet sync writes the phone's bank balances and Cash on hand. Install app 2.19.3 first.",
+  "version": "2.19.4",
+  "minNativeVersionCode": 56,
+  "publishedAt": "2027-01-01T11:06:22.354Z",
+  "notes": "Sheet sync writes through the bank relay. Install app 2.19.4 first, and update the relay script.",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -16,9 +16,9 @@
       "size": 25213
     },
     {
-      "path": "assets/index-DMw728-l.js",
-      "sha256": "beb366623caf5cf54d3bb8ef2397774f6a91af41afd997a03a30d61a044f7d14",
-      "size": 507026
+      "path": "assets/index-CcjKKrjf.js",
+      "sha256": "a595763776249c7fbf4e2f8c5599760d07aeb301fac802e7bba44fc307464a73",
+      "size": 509295
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "5f55a76488c1ec03600bf72e606f7eab9eaaa9b15ca932972e32dad83e7475f5",
+      "sha256": "06dbc84cc45521b657d049682704b9837d5688c1b9c6699dd45457e908af3394",
       "size": 679
     },
     {
