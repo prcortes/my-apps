@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.19.5",
+  "version": "2.19.6",
   "minNativeVersionCode": 56,
-  "publishedAt": "2027-01-01T11:34:34.304Z",
-  "notes": "Relay sheet reads accept numbers and yes/no cells, so the balance write can finish.",
+  "publishedAt": "2027-01-01T11:38:42.381Z",
+  "notes": "Rollback to the 2.19.4 screen. Close the app fully and open it again.",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -16,9 +16,9 @@
       "size": 25213
     },
     {
-      "path": "assets/index-Qe4pUAx1.js",
-      "sha256": "5f4cf506b0d0329f17243b62ea3ec4a33898fe26dab3281045c6c3c142f6c80d",
-      "size": 509557
+      "path": "assets/index-CcjKKrjf.js",
+      "sha256": "a595763776249c7fbf4e2f8c5599760d07aeb301fac802e7bba44fc307464a73",
+      "size": 509295
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "410e51909a7fb01696603f3aba8d36d9f65b0d2bb9349c0dd6c0684ab20dbc23",
+      "sha256": "06dbc84cc45521b657d049682704b9837d5688c1b9c6699dd45457e908af3394",
       "size": 679
     },
     {
