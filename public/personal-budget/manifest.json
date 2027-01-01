@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.19.6",
-  "minNativeVersionCode": 56,
-  "publishedAt": "2027-01-01T11:38:42.381Z",
-  "notes": "Rollback to the 2.19.4 screen. Close the app fully and open it again.",
+  "version": "2.19.8",
+  "minNativeVersionCode": 57,
+  "publishedAt": "2027-01-01T13:06:04.988Z",
+  "notes": "Bills whose match words were saved as text no longer stop the home screen.",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
       "size": 13583
     },
     {
-      "path": "assets/index-BP8ElMju.css",
-      "sha256": "4d21851fa9220e5562ab87a1654f2ae5037c76d30cd46e072bb21dd8567e8f79",
-      "size": 25213
+      "path": "assets/index-1xH6wZYn.css",
+      "sha256": "34bd46c0d72b5821610971ec4a1cfcf5cae5538c90d08b407422930e416228d0",
+      "size": 25237
     },
     {
-      "path": "assets/index-CcjKKrjf.js",
-      "sha256": "a595763776249c7fbf4e2f8c5599760d07aeb301fac802e7bba44fc307464a73",
-      "size": 509295
+      "path": "assets/index-Bcrak09U.js",
+      "sha256": "8eb6668b8ca146e814f9daa4cc43ff5c26734a5c4a40e5cac3eed8e583b721fd",
+      "size": 511945
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "06dbc84cc45521b657d049682704b9837d5688c1b9c6699dd45457e908af3394",
+      "sha256": "01b2995d6c9ff74dc399767518c210fb1b82c6d942bd3e2604e060a3f6b4a676",
       "size": 679
     },
     {
