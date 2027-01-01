@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.19.10",
+  "version": "2.19.11",
   "minNativeVersionCode": 59,
-  "publishedAt": "2027-01-01T20:26:39.002Z",
-  "notes": "Keep paid bill marks and restore December confirmations",
+  "publishedAt": "2027-01-01T20:54:49.806Z",
+  "notes": "Remove duplicate bills and restore December payments",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -16,9 +16,9 @@
       "size": 25237
     },
     {
-      "path": "assets/index-Lv1dm9wb.js",
-      "sha256": "2858dbcb2c04f940d6f5274bf0fa20c409f74fe355a8ce5696de1cfcffe77530",
-      "size": 523323
+      "path": "assets/index-C_HWdjcW.js",
+      "sha256": "292ed1548904ae745e26df135d15ba4454c3c3cb65e7913bf4d7ce9244ed1f90",
+      "size": 526338
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "fa64ecf5a2fb5a8869ffa5d8bccf5d0ad5138521cfe22116b424f50f54fb3147",
+      "sha256": "6733f7deb6fc0346283fdcfec886d19911da79f0897d47e9a1700c9aa9c3dc84",
       "size": 679
     },
     {
