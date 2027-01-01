@@ -1,8 +1,8 @@
 {
- "versionCode": 74,
- "versionName": "0.1.73",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.73-test.apk",
- "sha256": "592d25c3cf359fbb24381d51436c79fbd1dbc62c32a94b9acb060a6d5d8226df",
- "releaseNotes": "Turning RideAnalyzer off now takes both Uber and Lyft offline. The busy-area banner is compact, points at the nearest busy area, and shows only while idle.",
- "publishedAt": "2027-01-01T05:34:04Z"
+ "versionCode": 75,
+ "versionName": "0.1.74",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.74-test.apk",
+ "sha256": "9d5d8cca2f7059c3c242a7aab27fbc717250751ca069f05804dc9f731577164b",
+ "releaseNotes": "The busy-area banner is one line and suggests the nearest busy area, including the west suburbs. It hides when nothing is close, and no longer flickers.",
+ "publishedAt": "2027-01-01T06:28:27Z"
 }
