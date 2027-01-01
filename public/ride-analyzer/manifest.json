@@ -1,8 +1,8 @@
 {
- "versionCode": 72,
- "versionName": "0.1.71",
- "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.71-test.apk",
- "sha256": "41da6d0b6a92b3956e0d907fe126a165a2db2027064eeca3439d8142e5856c4a",
- "releaseNotes": "Rules has a Max total trip time filter. It is off until you turn it on. When it is on, an Uber or Lyft offer whose pickup minutes plus trip minutes is over your limit is SKIP, even if the pay is good. A trip exactly at the limit is allowed. If pickup or trip minutes were not read, this filter is left out.",
- "publishedAt": "2027-01-01T02:15:31Z"
+ "versionCode": 73,
+ "versionName": "0.1.72",
+ "apkUrl": "https://prcortes.github.io/my-apps/ride-analyzer/RideAnalyzer-v0.1.72-test.apk",
+ "sha256": "16db3f6fe063f0f91979f6d585d93f2240c06b7ea5e06e290f21054b20f1e9c9",
+ "releaseNotes": "Rules has a Skip rides with stops switch. It is off until you turn it on. When it is on, an Uber or Lyft offer that includes a stop is SKIP. Lyft requests that show Dismiss instead of X are declined by tapping Dismiss.",
+ "publishedAt": "2027-01-01T04:37:18Z"
 }
