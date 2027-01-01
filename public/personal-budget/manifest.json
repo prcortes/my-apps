@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.19.11",
+  "version": "2.19.12",
   "minNativeVersionCode": 59,
-  "publishedAt": "2027-01-01T20:54:49.806Z",
-  "notes": "Remove duplicate bills and restore December payments",
+  "publishedAt": "2027-01-01T21:03:59.835Z",
+  "notes": "Merge Drive Sally into one weekly car rental",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -16,9 +16,9 @@
       "size": 25237
     },
     {
-      "path": "assets/index-C_HWdjcW.js",
-      "sha256": "292ed1548904ae745e26df135d15ba4454c3c3cb65e7913bf4d7ce9244ed1f90",
-      "size": 526338
+      "path": "assets/index-fZxbaXWU.js",
+      "sha256": "9163db49b7cc4c34cad4e00bf19fabc58461e6aacdfe029822cbe5a2c76b75b2",
+      "size": 528298
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "6733f7deb6fc0346283fdcfec886d19911da79f0897d47e9a1700c9aa9c3dc84",
+      "sha256": "cb24949d1e003a3134332c973cf4516e78ff9d2a64e97afc4baf9926bb648816",
       "size": 679
     },
     {
