@@ -322,11 +322,21 @@ function sheetBook_() {
   return SpreadsheetApp.openById(SHEET_ID);
 }
 
+function cellText_(value) {
+  if (value === null || value === undefined || value === "") return "";
+  if (Object.prototype.toString.call(value) === "[object Date]") return value.toISOString();
+  if (value === true) return "TRUE";
+  if (value === false) return "FALSE";
+  return String(value);
+}
+
 function sheetValues_(sheet) {
   var lastRow = sheet.getLastRow();
   var lastCol = Math.max(sheet.getLastColumn(), 1);
   if (lastRow < 1) return [];
-  return sheet.getRange(1, 1, lastRow, lastCol).getValues();
+  return sheet.getRange(1, 1, lastRow, lastCol).getDisplayValues().map(function (row) {
+    return row.map(cellText_);
+  });
 }
 
 function sheetRead_() {
