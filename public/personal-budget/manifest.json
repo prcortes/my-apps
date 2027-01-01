@@ -1,9 +1,9 @@
 {
   "app": "personal-budget",
-  "version": "2.19.8",
-  "minNativeVersionCode": 57,
-  "publishedAt": "2027-01-01T13:06:04.988Z",
-  "notes": "Bills whose match words were saved as text no longer stop the home screen.",
+  "version": "2.19.9",
+  "minNativeVersionCode": 58,
+  "publishedAt": "2027-01-01T13:33:12.238Z",
+  "notes": "Saved amounts and other fields are read safely, even when they were stored as text.",
   "files": [
     {
       "path": "apple-touch-icon.png",
@@ -16,9 +16,9 @@
       "size": 25237
     },
     {
-      "path": "assets/index-Bcrak09U.js",
-      "sha256": "8eb6668b8ca146e814f9daa4cc43ff5c26734a5c4a40e5cac3eed8e583b721fd",
-      "size": 511945
+      "path": "assets/index-VsLleMxd.js",
+      "sha256": "504a8671d4aa071e0ce0dd71f10dae379d27682e245e7c2bbc669c0f7951a392",
+      "size": 520596
     },
     {
       "path": "assets/manrope-latin-DWCg7QaS.woff2",
@@ -37,7 +37,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "01b2995d6c9ff74dc399767518c210fb1b82c6d942bd3e2604e060a3f6b4a676",
+      "sha256": "613ef28c3e8be424aec6bc7687a087fe596fe01d0b0f08e0feb56c7e8cd954ae",
       "size": 679
     },
     {
